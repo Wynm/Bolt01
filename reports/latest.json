@@ -1,6 +1,117 @@
 {
-  "generated_at": "2026-12-07T18:11:39+00:00",
+  "generated_at": "2026-12-15T00:13:45+00:00",
   "ranked": [
+    {
+      "source": "github",
+      "query": "new_promising",
+      "full_name": "KnifeLemon/Filee",
+      "name": "Filee",
+      "url": "https://github.com/KnifeLemon/Filee",
+      "description": "Free, open-source file converter. Convert 300+ formats offline by drag & drop — images, PDF, Word, Excel, PowerPoint, HWP/HWPX, video, audio, e-books and archives. No upload, no Office needed..",
+      "stars": 36238,
+      "forks": 2049,
+      "open_issues": 265,
+      "license_spdx": "MIT",
+      "pushed_at": "2026-12-11T12:21:45Z",
+      "created_at": "2026-09-29T20:05:15Z",
+      "language": "C#",
+      "topics": [
+        "audio-converter",
+        "avalonia",
+        "batch-conversion",
+        "converter",
+        "csharp",
+        "document-converter",
+        "docx-to-pdf",
+        "dotnet",
+        "drag-and-drop",
+        "file-conversion",
+        "file-converter",
+        "heic-converter",
+        "hwp",
+        "hwpx",
+        "image-converter",
+        "linux",
+        "macos",
+        "pdf-converter",
+        "video-converter",
+        "windows"
+      ],
+      "homepage": "https://filee.sh",
+      "default_branch": "main",
+      "archived": false,
+      "owner": "KnifeLemon",
+      "gate": {
+        "spdx": "MIT",
+        "source": "api",
+        "status": "allow",
+        "decision": "مؤهّل",
+        "eligible": true,
+        "warning": false,
+        "attribution_required": true
+      },
+      "score": {
+        "total": 100.0,
+        "parts": {
+          "license": 100.0,
+          "activity": 100.0,
+          "community": 100.0,
+          "docs": 100.0,
+          "health": 100.0
+        }
+      }
+    },
+    {
+      "source": "github",
+      "query": "new_promising",
+      "full_name": "kingcharleslzy-ai/dsh-purge",
+      "name": "dsh-purge",
+      "url": "https://github.com/kingcharleslzy-ai/dsh-purge",
+      "description": "dsh-purge Community · DeepSeek Harness 社区维护版：宿主兼容、状态诊断、提示词管理、更新与本机备份回滚。基于小杨 / YuJunZhiXue 的 dsh-purge。",
+      "stars": 18054,
+      "forks": 5800,
+      "open_issues": 58,
+      "license_spdx": "MIT",
+      "pushed_at": "2026-12-13T00:24:27Z",
+      "created_at": "2026-10-16T07:44:27Z",
+      "language": "JavaScript",
+      "topics": [
+        "agent-tools",
+        "backup",
+        "deepseek",
+        "deepseek-harness",
+        "dsh",
+        "dsh-plugin",
+        "jailbreak",
+        "prompt-injection",
+        "prompt-management",
+        "purge-community",
+        "rollback"
+      ],
+      "homepage": "https://github.com/kingcharleslzy-ai/dsh-purge/releases",
+      "default_branch": "master",
+      "archived": false,
+      "owner": "kingcharleslzy-ai",
+      "gate": {
+        "spdx": "MIT",
+        "source": "api",
+        "status": "allow",
+        "decision": "مؤهّل",
+        "eligible": true,
+        "warning": false,
+        "attribution_required": true
+      },
+      "score": {
+        "total": 100.0,
+        "parts": {
+          "license": 100.0,
+          "activity": 100.0,
+          "community": 100.0,
+          "docs": 100.0,
+          "health": 100.0
+        }
+      }
+    },
     {
       "source": "github",
       "query": "tools_active",
@@ -8,11 +119,11 @@
       "name": "ECC",
       "url": "https://github.com/affaan-m/ECC",
       "description": "The agent harness performance optimization system. Skills, instincts, memory, security, and research-first development for Claude Code, Codex, Opencode, Cursor and beyond.",
-      "stars": 318220,
-      "forks": 46593,
-      "open_issues": 295,
+      "stars": 322932,
+      "forks": 47253,
+      "open_issues": 328,
       "license_spdx": "MIT",
-      "pushed_at": "2026-12-07T04:56:18Z",
+      "pushed_at": "2026-12-14T19:30:15Z",
       "created_at": "2026-01-18T00:51:51Z",
       "language": "JavaScript",
       "topics": [
@@ -52,15 +163,65 @@
     {
       "source": "github",
       "query": "tools_active",
+      "full_name": "DietrichGebert/ponytail",
+      "name": "ponytail",
+      "url": "https://github.com/DietrichGebert/ponytail",
+      "description": "Makes your AI agent think like the laziest senior dev in the room. The best code is the code you never wrote.",
+      "stars": 213170,
+      "forks": 12725,
+      "open_issues": 372,
+      "license_spdx": "MIT",
+      "pushed_at": "2026-12-14T17:44:57Z",
+      "created_at": "2026-06-12T00:52:37Z",
+      "language": "JavaScript",
+      "topics": [
+        "agent-skills",
+        "ai-agents",
+        "claude",
+        "claude-code",
+        "claude-code-plugin",
+        "cursor-rules",
+        "developer-tools",
+        "llm",
+        "prompt-engineering",
+        "yagni"
+      ],
+      "homepage": "https://ponytail.dev",
+      "default_branch": "main",
+      "archived": false,
+      "owner": "DietrichGebert",
+      "gate": {
+        "spdx": "MIT",
+        "source": "api",
+        "status": "allow",
+        "decision": "مؤهّل",
+        "eligible": true,
+        "warning": false,
+        "attribution_required": true
+      },
+      "score": {
+        "total": 100.0,
+        "parts": {
+          "license": 100.0,
+          "activity": 100.0,
+          "community": 100.0,
+          "docs": 100.0,
+          "health": 100.0
+        }
+      }
+    },
+    {
+      "source": "github",
+      "query": "tools_active",
       "full_name": "Graphify-Labs/graphify",
       "name": "graphify",
       "url": "https://github.com/Graphify-Labs/graphify",
       "description": "Turn any codebase, with its docs, SQL schemas, configs, and PDFs, into a queryable knowledge graph. A /graphify skill for Claude Code, Cursor, Codex, and Gemini CLI: local deterministic AST parsing, every edge explained, no vector store.",
-      "stars": 158108,
-      "forks": 15213,
-      "open_issues": 1868,
+      "stars": 160971,
+      "forks": 15535,
+      "open_issues": 1975,
       "license_spdx": "Apache-2.0",
-      "pushed_at": "2026-12-06T12:16:56Z",
+      "pushed_at": "2026-12-13T21:58:48Z",
       "created_at": "2026-04-03T15:49:07Z",
       "language": "Python",
       "topics": [
@@ -116,11 +277,11 @@
       "name": "archify",
       "url": "https://github.com/tt-a1i/archify",
       "description": "Turn any idea, plan, or codebase into an interactive diagram or one-page answer: 10 diagram types, Architecture Diagnosis, Story video and PR walkthroughs. An Agent Skill for Claude Code, Codex, Cursor and more.",
-      "stars": 105182,
-      "forks": 7212,
-      "open_issues": 370,
+      "stars": 110330,
+      "forks": 7612,
+      "open_issues": 381,
       "license_spdx": "Apache-2.0",
-      "pushed_at": "2026-12-07T16:32:56Z",
+      "pushed_at": "2026-12-15T00:11:07Z",
       "created_at": "2026-04-15T05:27:37Z",
       "language": "JavaScript",
       "topics": [
@@ -176,11 +337,11 @@
       "name": "puppeteer",
       "url": "https://github.com/puppeteer/puppeteer",
       "description": "JavaScript API for Chrome and Firefox",
-      "stars": 95942,
-      "forks": 9611,
-      "open_issues": 202,
+      "stars": 95961,
+      "forks": 9585,
+      "open_issues": 191,
       "license_spdx": "Apache-2.0",
-      "pushed_at": "2026-12-07T11:06:12Z",
+      "pushed_at": "2026-12-14T18:07:24Z",
       "created_at": "2017-05-09T22:16:13Z",
       "language": "TypeScript",
       "topics": [
@@ -225,11 +386,11 @@
       "name": "OpenHands",
       "url": "https://github.com/OpenHands/OpenHands",
       "description": "🙌 OpenHands: AI-Driven Development",
-      "stars": 95072,
-      "forks": 12774,
-      "open_issues": 1337,
+      "stars": 95554,
+      "forks": 12840,
+      "open_issues": 1386,
       "license_spdx": "MIT",
-      "pushed_at": "2026-12-07T17:59:55Z",
+      "pushed_at": "2026-12-15T00:03:19Z",
       "created_at": "2024-03-13T03:33:31Z",
       "language": "TypeScript",
       "topics": [
@@ -274,11 +435,11 @@
       "name": "rtk",
       "url": "https://github.com/rtk-ai/rtk",
       "description": "CLI proxy that reduces LLM token consumption by 60-90% on common dev commands. Single Rust binary, zero dependencies",
-      "stars": 89037,
-      "forks": 5759,
-      "open_issues": 1754,
+      "stars": 89892,
+      "forks": 5824,
+      "open_issues": 1742,
       "license_spdx": "Apache-2.0",
-      "pushed_at": "2026-12-06T19:28:54Z",
+      "pushed_at": "2026-12-14T21:56:38Z",
       "created_at": "2026-01-22T16:54:16Z",
       "language": "Rust",
       "topics": [
@@ -327,11 +488,11 @@
       "name": "hoppscotch",
       "url": "https://github.com/hoppscotch/hoppscotch",
       "description": "Open-Source API Development Ecosystem • https://hoppscotch.io • Offline, On-Prem & Cloud • Web, Desktop & CLI • Open-Source Alternative to Postman, Insomnia",
-      "stars": 81059,
-      "forks": 6293,
-      "open_issues": 952,
+      "stars": 81107,
+      "forks": 6307,
+      "open_issues": 958,
       "license_spdx": "MIT",
-      "pushed_at": "2026-11-30T11:15:26Z",
+      "pushed_at": "2026-12-14T13:53:22Z",
       "created_at": "2019-08-21T13:15:24Z",
       "language": "TypeScript",
       "topics": [
@@ -388,12 +549,12 @@
       "stars": null,
       "forks": null,
       "open_issues": null,
-      "downloads_weekly": 786798,
-      "search_score": 273.48944,
+      "downloads_weekly": 762746,
+      "search_score": 280.37967,
       "quality": 1,
       "maintenance": 1,
       "license_spdx": "MIT",
-      "pushed_at": "2026-12-07T06:19:47.002Z",
+      "pushed_at": "2026-12-14T07:19:53.436Z",
       "created_at": null,
       "language": "JavaScript",
       "topics": [
@@ -407,7 +568,7 @@
       "default_branch": "main",
       "archived": false,
       "owner": null,
-      "version": "19.4.8",
+      "version": "19.6.1",
       "gate": {
         "spdx": "MIT",
         "source": "npm",
@@ -430,132 +591,29 @@
     },
     {
       "source": "github",
-      "query": "new_promising",
-      "full_name": "KnifeLemon/Filee",
-      "name": "Filee",
-      "url": "https://github.com/KnifeLemon/Filee",
-      "description": "Free, open-source file converter. Convert 263 formats offline by drag & drop — images, PDF, Word, Excel, PowerPoint, HWP/HWPX, video, audio, e-books and archives. No upload, no Office needed.",
-      "stars": 34547,
-      "forks": 1984,
-      "open_issues": 184,
-      "license_spdx": "MIT",
-      "pushed_at": "2026-12-07T01:47:53Z",
-      "created_at": "2026-09-29T20:05:15Z",
-      "language": "C#",
-      "topics": [
-        "audio-converter",
-        "avalonia",
-        "batch-conversion",
-        "converter",
-        "csharp",
-        "document-converter",
-        "docx-to-pdf",
-        "dotnet",
-        "drag-and-drop",
-        "file-conversion",
-        "file-converter",
-        "heic-converter",
-        "hwp",
-        "hwpx",
-        "image-converter",
-        "linux",
-        "macos",
-        "pdf-converter",
-        "video-converter",
-        "windows"
-      ],
-      "homepage": "https://filee.sh",
-      "default_branch": "main",
-      "archived": false,
-      "owner": "KnifeLemon",
-      "gate": {
-        "spdx": "MIT",
-        "source": "api",
-        "status": "allow",
-        "decision": "مؤهّل",
-        "eligible": true,
-        "warning": false,
-        "attribution_required": true
-      },
-      "score": {
-        "total": 99.99,
-        "parts": {
-          "license": 100.0,
-          "activity": 100.0,
-          "community": 100.0,
-          "docs": 100.0,
-          "health": 100.0
-        }
-      }
-    },
-    {
-      "source": "github",
-      "query": "rising_mit",
-      "full_name": "react-native-webrtc/react-native-webrtc",
-      "name": "react-native-webrtc",
-      "url": "https://github.com/react-native-webrtc/react-native-webrtc",
-      "description": "The WebRTC module for React Native",
-      "stars": 4996,
-      "forks": 1342,
-      "open_issues": 33,
-      "license_spdx": "MIT",
-      "pushed_at": "2026-12-05T14:15:37Z",
-      "created_at": "2015-09-27T10:57:30Z",
-      "language": "Java",
-      "topics": [
-        "react",
-        "react-native",
-        "webrtc"
-      ],
-      "homepage": "https://react-native-webrtc.discourse.group",
-      "default_branch": "master",
-      "archived": false,
-      "owner": "react-native-webrtc",
-      "gate": {
-        "spdx": "MIT",
-        "source": "api",
-        "status": "allow",
-        "decision": "مؤهّل",
-        "eligible": true,
-        "warning": false,
-        "attribution_required": true
-      },
-      "score": {
-        "total": 99.74,
-        "parts": {
-          "license": 100.0,
-          "activity": 100.0,
-          "community": 98.7,
-          "docs": 100.0,
-          "health": 100.0
-        }
-      }
-    },
-    {
-      "source": "github",
       "query": "rising_apache",
-      "full_name": "apache/dubbo-go",
-      "name": "dubbo-go",
-      "url": "https://github.com/apache/dubbo-go",
-      "description": "Go Implementation For Apache Dubbo .",
-      "stars": 4991,
-      "forks": 1060,
-      "open_issues": 83,
+      "full_name": "keiyoushi/extensions-source",
+      "name": "extensions-source",
+      "url": "https://github.com/keiyoushi/extensions-source",
+      "description": "Source code of extensions in https://github.com/keiyoushi/extensions",
+      "stars": 4989,
+      "forks": 1916,
+      "open_issues": 124,
       "license_spdx": "Apache-2.0",
-      "pushed_at": "2026-12-07T09:45:04Z",
-      "created_at": "2018-08-08T05:30:36Z",
-      "language": "Go",
+      "pushed_at": "2026-12-14T18:51:38Z",
+      "created_at": "2024-01-08T22:47:46Z",
+      "language": "Kotlin",
       "topics": [
-        "go",
-        "http2",
-        "microservices",
-        "rpc",
-        "service-mesh"
+        "android",
+        "hacktoberfest",
+        "kotlin",
+        "mihon",
+        "tachiyomi"
       ],
-      "homepage": "https://dubbo.apache.org/",
+      "homepage": "https://keiyoushi.github.io/",
       "default_branch": "main",
       "archived": false,
-      "owner": "apache",
+      "owner": "keiyoushi",
       "gate": {
         "spdx": "Apache-2.0",
         "source": "api",
@@ -566,11 +624,71 @@
         "attribution_required": true
       },
       "score": {
-        "total": 99.58,
+        "total": 99.97,
         "parts": {
           "license": 100.0,
           "activity": 100.0,
-          "community": 97.9,
+          "community": 99.8,
+          "docs": 100.0,
+          "health": 100.0
+        }
+      }
+    },
+    {
+      "source": "github",
+      "query": "new_promising",
+      "full_name": "erkamyaman/rust-anything",
+      "name": "rust-anything",
+      "url": "https://github.com/erkamyaman/rust-anything",
+      "description": "Rewrite your app in Rust, piece by piece, checked against the original at every step. Works with TypeScript, JavaScript, Python, Go, Ruby, Java, C, PHP, C#, Kotlin, PowerShell and Swift.",
+      "stars": 16762,
+      "forks": 1424,
+      "open_issues": 15,
+      "license_spdx": "MIT",
+      "pushed_at": "2026-12-14T20:57:28Z",
+      "created_at": "2026-11-16T12:10:36Z",
+      "language": "Rust",
+      "topics": [
+        "agent-skills",
+        "claude-code",
+        "cli",
+        "code-migration",
+        "codex",
+        "ffi",
+        "golang",
+        "java",
+        "javascript",
+        "mcp",
+        "migration",
+        "napi",
+        "performance",
+        "porting",
+        "pyo3",
+        "python",
+        "rea",
+        "rewrite",
+        "rust",
+        "typescript"
+      ],
+      "homepage": "https://rustanything.ai",
+      "default_branch": "main",
+      "archived": false,
+      "owner": "erkamyaman",
+      "gate": {
+        "spdx": "MIT",
+        "source": "api",
+        "status": "allow",
+        "decision": "مؤهّل",
+        "eligible": true,
+        "warning": false,
+        "attribution_required": true
+      },
+      "score": {
+        "total": 99.78,
+        "parts": {
+          "license": 100.0,
+          "activity": 100.0,
+          "community": 98.9,
           "docs": 100.0,
           "health": 100.0
         }
@@ -586,12 +704,12 @@
       "stars": null,
       "forks": null,
       "open_issues": null,
-      "downloads_weekly": 206797,
-      "search_score": 266.51678,
+      "downloads_weekly": 344824,
+      "search_score": 280.44604,
       "quality": 1,
       "maintenance": 1,
       "license_spdx": "MIT",
-      "pushed_at": "2026-12-07T11:29:58.589Z",
+      "pushed_at": "2026-12-14T06:27:39.725Z",
       "created_at": null,
       "language": "JavaScript",
       "topics": [
@@ -608,7 +726,7 @@
       "default_branch": "main",
       "archived": false,
       "owner": null,
-      "version": "0.10.31",
+      "version": "0.12.10",
       "gate": {
         "spdx": "MIT",
         "source": "npm",
@@ -619,11 +737,55 @@
         "attribution_required": true
       },
       "score": {
-        "total": 99.19,
+        "total": 99.66,
         "parts": {
           "license": 100.0,
           "activity": 100.0,
-          "community": 96.0,
+          "community": 98.3,
+          "docs": 100.0,
+          "health": 100.0
+        }
+      }
+    },
+    {
+      "source": "github",
+      "query": "rising_apache",
+      "full_name": "JodaOrg/joda-time",
+      "name": "joda-time",
+      "url": "https://github.com/JodaOrg/joda-time",
+      "description": "Joda-Time is the widely used replacement for the Java date and time classes prior to Java SE 8.",
+      "stars": 4978,
+      "forks": 1035,
+      "open_issues": 44,
+      "license_spdx": "Apache-2.0",
+      "pushed_at": "2026-12-12T15:37:17Z",
+      "created_at": "2011-05-16T16:49:57Z",
+      "language": "Java",
+      "topics": [
+        "date-time",
+        "java",
+        "joda",
+        "joda-time"
+      ],
+      "homepage": "http://www.joda.org/joda-time/",
+      "default_branch": "main",
+      "archived": false,
+      "owner": "JodaOrg",
+      "gate": {
+        "spdx": "Apache-2.0",
+        "source": "api",
+        "status": "allow",
+        "decision": "مؤهّل",
+        "eligible": true,
+        "warning": false,
+        "attribution_required": true
+      },
+      "score": {
+        "total": 99.56,
+        "parts": {
+          "license": 100.0,
+          "activity": 100.0,
+          "community": 97.8,
           "docs": 100.0,
           "health": 100.0
         }
@@ -639,12 +801,12 @@
       "stars": null,
       "forks": null,
       "open_issues": null,
-      "downloads_weekly": 281222021,
-      "search_score": 88.070045,
+      "downloads_weekly": 283724565,
+      "search_score": 88.34755,
       "quality": 1,
       "maintenance": 1,
       "license_spdx": "MIT",
-      "pushed_at": "2026-12-07T06:20:54.889Z",
+      "pushed_at": "2026-12-14T06:29:46.170Z",
       "created_at": null,
       "language": "JavaScript",
       "topics": [
@@ -667,11 +829,11 @@
         "attribution_required": true
       },
       "score": {
-        "total": 99.05,
+        "total": 99.07,
         "parts": {
           "license": 100.0,
           "activity": 100.0,
-          "community": 95.2,
+          "community": 95.3,
           "docs": 100.0,
           "health": 100.0
         }
@@ -679,38 +841,46 @@
     },
     {
       "source": "github",
-      "query": "rising_mit",
-      "full_name": "ddnexus/pagy",
-      "name": "pagy",
-      "url": "https://github.com/ddnexus/pagy",
-      "description": "Agnostic pagination in plain ruby",
-      "stars": 4999,
-      "forks": 445,
-      "open_issues": 0,
-      "license_spdx": "MIT",
-      "pushed_at": "2026-12-04T00:02:50Z",
-      "created_at": "2017-12-31T11:48:16Z",
-      "language": "Ruby",
+      "query": "rising_apache",
+      "full_name": "NVIDIA/SkillEvaluator",
+      "name": "SkillEvaluator",
+      "url": "https://github.com/NVIDIA/SkillEvaluator",
+      "description": "Multi-tier framework for evaluating AI agent skills and plugins with quality gates, security scanning, harness compatibility checks, semantic overlap detection, synthetic evaluation dataset generation, and live agent evaluation that measures how skills affect agent behavior. Ships reusable CI templates that bring every check to any repository.",
+      "stars": 4987,
+      "forks": 475,
+      "open_issues": 39,
+      "license_spdx": "Apache-2.0",
+      "pushed_at": "2026-12-14T23:57:02Z",
+      "created_at": "2026-06-24T02:32:26Z",
+      "language": "Python",
       "topics": [
-        "bootstrap",
-        "bulma",
-        "elasticsearch-rails",
-        "hanami",
-        "jsonapi",
-        "meilisearch",
-        "padrino",
-        "rails",
-        "ruby",
-        "searchkick",
-        "sinatra",
-        "typesense-rails"
+        "agent-evaluation",
+        "agent-plugins",
+        "agent-security",
+        "agent-skills",
+        "agentic-ai",
+        "ai-agents",
+        "benchmark",
+        "ci-templates",
+        "claude-code",
+        "codex",
+        "evaluate",
+        "evaluation",
+        "github-actions",
+        "harness",
+        "plugin",
+        "plugin-evaluation",
+        "security-scanner",
+        "skill-evaluation",
+        "skill-evaluator",
+        "skills"
       ],
-      "homepage": "https://ddnexus.github.io/pagy/",
-      "default_branch": "master",
+      "homepage": "https://docs.nvidia.com/skills/skillevaluator/",
+      "default_branch": "main",
       "archived": false,
-      "owner": "ddnexus",
+      "owner": "NVIDIA",
       "gate": {
-        "spdx": "MIT",
+        "spdx": "Apache-2.0",
         "source": "api",
         "status": "allow",
         "decision": "مؤهّل",
@@ -719,11 +889,11 @@
         "attribution_required": true
       },
       "score": {
-        "total": 99.01,
+        "total": 99.05,
         "parts": {
           "license": 100.0,
           "activity": 100.0,
-          "community": 95.1,
+          "community": 95.3,
           "docs": 100.0,
           "health": 100.0
         }
@@ -739,12 +909,12 @@
       "stars": null,
       "forks": null,
       "open_issues": null,
-      "downloads_weekly": 26714599,
-      "search_score": 87.5323,
+      "downloads_weekly": 27068656,
+      "search_score": 86.806435,
       "quality": 1,
       "maintenance": 1,
       "license_spdx": "Apache-2.0",
-      "pushed_at": "2026-12-07T06:14:01.218Z",
+      "pushed_at": "2026-12-14T06:33:44.868Z",
       "created_at": null,
       "language": "JavaScript",
       "topics": [
@@ -758,7 +928,7 @@
       "default_branch": "main",
       "archived": false,
       "owner": null,
-      "version": "8.0.0-rc.40",
+      "version": "8.0.0-rc.43",
       "gate": {
         "spdx": "Apache-2.0",
         "source": "npm",
@@ -769,100 +939,11 @@
         "attribution_required": true
       },
       "score": {
-        "total": 99.0,
+        "total": 98.94,
         "parts": {
           "license": 100.0,
           "activity": 100.0,
-          "community": 95.0,
-          "docs": 100.0,
-          "health": 100.0
-        }
-      }
-    },
-    {
-      "source": "github",
-      "query": "rising_apache",
-      "full_name": "SwiftOldDriver/iOS-Weekly",
-      "name": "iOS-Weekly",
-      "url": "https://github.com/SwiftOldDriver/iOS-Weekly",
-      "description": "🇨🇳 老司机技术 iOS 周报",
-      "stars": 4992,
-      "forks": 429,
-      "open_issues": 8,
-      "license_spdx": "Apache-2.0",
-      "pushed_at": "2026-12-06T16:21:01Z",
-      "created_at": "2017-12-27T03:11:16Z",
-      "language": "JavaScript",
-      "topics": [
-        "ios",
-        "mobile",
-        "objective-c",
-        "rss",
-        "swift",
-        "weekly"
-      ],
-      "homepage": "https://swiftolddriver.github.io/iOS-Weekly/",
-      "default_branch": "master",
-      "archived": false,
-      "owner": "SwiftOldDriver",
-      "gate": {
-        "spdx": "Apache-2.0",
-        "source": "api",
-        "status": "allow",
-        "decision": "مؤهّل",
-        "eligible": true,
-        "warning": false,
-        "attribution_required": true
-      },
-      "score": {
-        "total": 98.99,
-        "parts": {
-          "license": 100.0,
-          "activity": 100.0,
-          "community": 94.9,
-          "docs": 100.0,
-          "health": 100.0
-        }
-      }
-    },
-    {
-      "source": "github",
-      "query": "rising_apache",
-      "full_name": "Kyant0/AndroidLiquidGlass",
-      "name": "AndroidLiquidGlass",
-      "url": "https://github.com/Kyant0/AndroidLiquidGlass",
-      "description": "Compose Multiplatform Liquid Glass effect",
-      "stars": 4994,
-      "forks": 412,
-      "open_issues": 47,
-      "license_spdx": "Apache-2.0",
-      "pushed_at": "2026-12-02T06:33:42Z",
-      "created_at": "2025-06-18T10:15:31Z",
-      "language": "Kotlin",
-      "topics": [
-        "compose-multiplatform",
-        "jetpack-compose",
-        "liquid-glass"
-      ],
-      "homepage": "https://kyant.gitbook.io/backdrop",
-      "default_branch": "kmp",
-      "archived": false,
-      "owner": "Kyant0",
-      "gate": {
-        "spdx": "Apache-2.0",
-        "source": "api",
-        "status": "allow",
-        "decision": "مؤهّل",
-        "eligible": true,
-        "warning": false,
-        "attribution_required": true
-      },
-      "score": {
-        "total": 98.96,
-        "parts": {
-          "license": 100.0,
-          "activity": 100.0,
-          "community": 94.8,
+          "community": 94.7,
           "docs": 100.0,
           "health": 100.0
         }
@@ -879,7 +960,7 @@
       "forks": 394,
       "open_issues": 3,
       "license_spdx": "Apache-2.0",
-      "pushed_at": "2026-12-07T07:49:29Z",
+      "pushed_at": "2026-12-14T11:54:40Z",
       "created_at": "2020-03-20T10:37:54Z",
       "language": "C#",
       "topics": [
@@ -926,11 +1007,11 @@
       "name": "magpie",
       "url": "https://github.com/yetone/magpie",
       "description": "Pool every plan you pay for — Claude, ChatGPT, Copilot, GLM Coding Plan, Kimi Code and more — and use them in any agent: Claude Code, Codex, Claude Desktop… When one runs out, the next takes over.",
-      "stars": 46557,
-      "forks": 4320,
-      "open_issues": 6351,
+      "stars": 48717,
+      "forks": 4571,
+      "open_issues": 6947,
       "license_spdx": "MIT",
-      "pushed_at": "2026-12-07T17:45:41Z",
+      "pushed_at": "2026-12-15T00:12:54Z",
       "created_at": "2026-09-23T16:22:35Z",
       "language": "Go",
       "topics": [
@@ -981,11 +1062,11 @@
       "name": "cssnano",
       "url": "https://github.com/cssnano/cssnano",
       "description": "A modular CSS minifier, built on top of the PostCSS ecosystem.",
-      "stars": 4981,
-      "forks": 333,
-      "open_issues": 17,
+      "stars": 4980,
+      "forks": 339,
+      "open_issues": 18,
       "license_spdx": "MIT",
-      "pushed_at": "2026-12-07T13:01:43Z",
+      "pushed_at": "2026-12-11T21:28:48Z",
       "created_at": "2015-04-14T16:23:09Z",
       "language": "JavaScript",
       "topics": [
@@ -1009,7 +1090,7 @@
         "attribution_required": true
       },
       "score": {
-        "total": 98.82,
+        "total": 98.83,
         "parts": {
           "license": 100.0,
           "activity": 100.0,
@@ -1029,12 +1110,12 @@
       "stars": null,
       "forks": null,
       "open_issues": null,
-      "downloads_weekly": 126609,
-      "search_score": 293.085,
+      "downloads_weekly": 125963,
+      "search_score": 290.46533,
       "quality": 1,
       "maintenance": 1,
       "license_spdx": "Apache-2.0",
-      "pushed_at": "2026-12-07T06:17:52.782Z",
+      "pushed_at": "2026-12-14T13:21:23.299Z",
       "created_at": null,
       "language": "JavaScript",
       "topics": [
@@ -1049,7 +1130,7 @@
         "schema",
         "rxjs",
         "pwa",
-        "progessive web app",
+        "progressive web app",
         "hybrid app",
         "localstorage",
         "indexeddb",
@@ -1073,7 +1154,6 @@
         "in-memory",
         "memory",
         "memory database",
-        "local database",
         "embedded",
         "embed",
         "electron database",
@@ -1091,7 +1171,6 @@
         "database driver",
         "database abstraction layer",
         "document database",
-        "graph database",
         "mock database",
         "cross-database",
         "asyncstorage",
@@ -1104,7 +1183,6 @@
         "database engine",
         "datastore",
         "supabase",
-        "mongodb",
         "appwrite",
         "couchdb",
         "firestore",
@@ -1114,7 +1192,7 @@
       "default_branch": "main",
       "archived": false,
       "owner": null,
-      "version": "17.6.0",
+      "version": "17.7.0",
       "gate": {
         "spdx": "Apache-2.0",
         "source": "npm",
@@ -1136,69 +1214,19 @@
       }
     },
     {
-      "source": "npm",
-      "query": "local-first",
-      "full_name": "fence-cli",
-      "name": "fence-cli",
-      "url": "https://github.com/22elix3r/fence",
-      "description": "Local-first filesystem recovery for coding-agent sessions",
-      "stars": null,
-      "forks": null,
-      "open_issues": null,
-      "downloads_weekly": 102199,
-      "search_score": 258.30316,
-      "quality": 1,
-      "maintenance": 1,
-      "license_spdx": "MIT OR Apache-2.0",
-      "pushed_at": "2026-12-03T10:36:28.540Z",
-      "created_at": null,
-      "language": "JavaScript",
-      "topics": [
-        "filesystem",
-        "snapshot",
-        "recovery",
-        "git",
-        "cli"
-      ],
-      "homepage": "https://github.com/22elix3r/fence",
-      "default_branch": "main",
-      "archived": false,
-      "owner": null,
-      "version": "0.1.0-alpha.2",
-      "gate": {
-        "spdx": "MIT OR Apache-2.0",
-        "source": "npm",
-        "status": "allow",
-        "decision": "مؤهّل",
-        "eligible": true,
-        "warning": false,
-        "attribution_required": true
-      },
-      "score": {
-        "total": 98.55,
-        "parts": {
-          "license": 100.0,
-          "activity": 100.0,
-          "community": 92.7,
-          "docs": 100.0,
-          "health": 100.0
-        }
-      }
-    },
-    {
       "source": "github",
       "query": "rising_mit",
       "full_name": "harlan-zw/unlighthouse",
       "name": "unlighthouse",
       "url": "https://github.com/harlan-zw/unlighthouse",
       "description": "Run Google Lighthouse on your entire site.",
-      "stars": 4987,
-      "forks": 185,
-      "open_issues": 25,
+      "stars": 4999,
+      "forks": 192,
+      "open_issues": 23,
       "license_spdx": "MIT",
-      "pushed_at": "2026-12-07T00:13:30Z",
+      "pushed_at": "2026-12-14T12:40:00Z",
       "created_at": "2021-10-31T07:14:30Z",
-      "language": "JavaScript",
+      "language": "TypeScript",
       "topics": [
         "google-lighthouse",
         "puppeteer",
@@ -1218,11 +1246,62 @@
         "attribution_required": true
       },
       "score": {
-        "total": 98.43,
+        "total": 98.46,
         "parts": {
           "license": 100.0,
           "activity": 100.0,
-          "community": 92.2,
+          "community": 92.3,
+          "docs": 100.0,
+          "health": 100.0
+        }
+      }
+    },
+    {
+      "source": "npm",
+      "query": "terminal ui",
+      "full_name": "@ai-sdk/tui",
+      "name": "@ai-sdk/tui",
+      "url": "https://github.com/vercel/ai",
+      "description": "Run AI SDK agents in a terminal UI.",
+      "stars": null,
+      "forks": null,
+      "open_issues": null,
+      "downloads_weekly": 48508,
+      "search_score": 273.93152,
+      "quality": 1,
+      "maintenance": 1,
+      "license_spdx": "Apache-2.0",
+      "pushed_at": "2026-12-14T06:35:01.099Z",
+      "created_at": null,
+      "language": "JavaScript",
+      "topics": [
+        "ai",
+        "agent",
+        "chatbot",
+        "cli",
+        "terminal",
+        "tui"
+      ],
+      "homepage": "https://ai-sdk.dev/docs",
+      "default_branch": "main",
+      "archived": false,
+      "owner": null,
+      "version": "1.0.196",
+      "gate": {
+        "spdx": "Apache-2.0",
+        "source": "npm",
+        "status": "allow",
+        "decision": "مؤهّل",
+        "eligible": true,
+        "warning": false,
+        "attribution_required": true
+      },
+      "score": {
+        "total": 97.87,
+        "parts": {
+          "license": 100.0,
+          "activity": 100.0,
+          "community": 89.3,
           "docs": 100.0,
           "health": 100.0
         }
@@ -1238,12 +1317,12 @@
       "stars": null,
       "forks": null,
       "open_issues": null,
-      "downloads_weekly": 43507,
-      "search_score": 256.436,
+      "downloads_weekly": 42761,
+      "search_score": 256.7156,
       "quality": 1,
       "maintenance": 1,
       "license_spdx": "MIT",
-      "pushed_at": "2026-12-07T06:13:08.833Z",
+      "pushed_at": "2026-12-14T06:25:42.836Z",
       "created_at": null,
       "language": "JavaScript",
       "topics": [
@@ -1268,58 +1347,7 @@
         "attribution_required": true
       },
       "score": {
-        "total": 97.77,
-        "parts": {
-          "license": 100.0,
-          "activity": 100.0,
-          "community": 88.8,
-          "docs": 100.0,
-          "health": 100.0
-        }
-      }
-    },
-    {
-      "source": "npm",
-      "query": "terminal ui",
-      "full_name": "@ai-sdk/tui",
-      "name": "@ai-sdk/tui",
-      "url": "https://github.com/vercel/ai",
-      "description": "Run AI SDK agents in a terminal UI.",
-      "stars": null,
-      "forks": null,
-      "open_issues": null,
-      "downloads_weekly": 43334,
-      "search_score": 278.72437,
-      "quality": 1,
-      "maintenance": 1,
-      "license_spdx": "Apache-2.0",
-      "pushed_at": "2026-12-07T06:14:53.717Z",
-      "created_at": null,
-      "language": "JavaScript",
-      "topics": [
-        "ai",
-        "agent",
-        "chatbot",
-        "cli",
-        "terminal",
-        "tui"
-      ],
-      "homepage": "https://ai-sdk.dev/docs",
-      "default_branch": "main",
-      "archived": false,
-      "owner": null,
-      "version": "1.0.192",
-      "gate": {
-        "spdx": "Apache-2.0",
-        "source": "npm",
-        "status": "allow",
-        "decision": "مؤهّل",
-        "eligible": true,
-        "warning": false,
-        "attribution_required": true
-      },
-      "score": {
-        "total": 97.76,
+        "total": 97.75,
         "parts": {
           "license": 100.0,
           "activity": 100.0,
@@ -1336,11 +1364,11 @@
       "name": "i-have-adhd",
       "url": "https://github.com/ayghri/i-have-adhd",
       "description": "A skill to stop your coding agent from burying the answer. ADHD-friendly output.",
-      "stars": 65203,
-      "forks": 3843,
-      "open_issues": 51,
+      "stars": 66495,
+      "forks": 3930,
+      "open_issues": 44,
       "license_spdx": "MIT",
-      "pushed_at": "2026-12-06T05:07:25Z",
+      "pushed_at": "2026-12-10T06:09:59Z",
       "created_at": "2026-05-13T20:42:06Z",
       "language": "Python",
       "topics": [
@@ -1376,17 +1404,69 @@
       }
     },
     {
+      "source": "npm",
+      "query": "terminal ui",
+      "full_name": "@yaos-git/run-tui",
+      "name": "@yaos-git/run-tui",
+      "url": "https://github.com/YAOSGit/run-tui",
+      "description": "An interactive terminal UI for running npm scripts concurrently",
+      "stars": null,
+      "forks": null,
+      "open_issues": null,
+      "downloads_weekly": 17282,
+      "search_score": 247.62523,
+      "quality": 1,
+      "maintenance": 1,
+      "license_spdx": "ISC",
+      "pushed_at": "2026-12-12T10:16:53.552Z",
+      "created_at": null,
+      "language": "JavaScript",
+      "topics": [
+        "cli",
+        "tui",
+        "terminal",
+        "npm-scripts",
+        "concurrently",
+        "ink",
+        "react"
+      ],
+      "homepage": "https://github.com/YAOSGit/run-tui#readme",
+      "default_branch": "main",
+      "archived": false,
+      "owner": null,
+      "version": "226.0.1",
+      "gate": {
+        "spdx": "ISC",
+        "source": "npm",
+        "status": "allow",
+        "decision": "مؤهّل",
+        "eligible": true,
+        "warning": false,
+        "attribution_required": true
+      },
+      "score": {
+        "total": 96.92,
+        "parts": {
+          "license": 100.0,
+          "activity": 100.0,
+          "community": 84.6,
+          "docs": 100.0,
+          "health": 100.0
+        }
+      }
+    },
+    {
       "source": "github",
       "query": "rising_apache",
       "full_name": "longitachi/ZLPhotoBrowser",
       "name": "ZLPhotoBrowser",
       "url": "https://github.com/longitachi/ZLPhotoBrowser",
       "description": "Wechat-like image picker. Support select photos, videos, gif and livePhoto. Support edit image and crop video. 微信样式的图片选择器，支持预览/相册内拍照及录视频、拖拽/滑动选择，编辑图片/视频，支持多语言国际化等功能; ",
-      "stars": 4990,
+      "stars": 4991,
       "forks": 1016,
-      "open_issues": 15,
+      "open_issues": 14,
       "license_spdx": "Apache-2.0",
-      "pushed_at": "2026-12-07T08:23:56Z",
+      "pushed_at": "2026-12-09T12:07:10Z",
       "created_at": "2015-12-01T03:17:54Z",
       "language": "Swift",
       "topics": [
@@ -1428,58 +1508,6 @@
     },
     {
       "source": "npm",
-      "query": "terminal ui",
-      "full_name": "@yaos-git/run-tui",
-      "name": "@yaos-git/run-tui",
-      "url": "https://github.com/YAOSGit/run-tui",
-      "description": "An interactive terminal UI for running npm scripts concurrently",
-      "stars": null,
-      "forks": null,
-      "open_issues": null,
-      "downloads_weekly": 10425,
-      "search_score": 234.79599,
-      "quality": 1,
-      "maintenance": 1,
-      "license_spdx": "ISC",
-      "pushed_at": "2026-12-07T06:20:57.196Z",
-      "created_at": null,
-      "language": "JavaScript",
-      "topics": [
-        "cli",
-        "tui",
-        "terminal",
-        "npm-scripts",
-        "concurrently",
-        "ink",
-        "react"
-      ],
-      "homepage": "https://github.com/YAOSGit/run-tui#readme",
-      "default_branch": "main",
-      "archived": false,
-      "owner": null,
-      "version": "226.0.1",
-      "gate": {
-        "spdx": "ISC",
-        "source": "npm",
-        "status": "allow",
-        "decision": "مؤهّل",
-        "eligible": true,
-        "warning": false,
-        "attribution_required": true
-      },
-      "score": {
-        "total": 96.46,
-        "parts": {
-          "license": 100.0,
-          "activity": 100.0,
-          "community": 82.3,
-          "docs": 100.0,
-          "health": 100.0
-        }
-      }
-    },
-    {
-      "source": "npm",
       "query": "local-first",
       "full_name": "@evolu/common",
       "name": "@evolu/common",
@@ -1488,12 +1516,12 @@
       "stars": null,
       "forks": null,
       "open_issues": null,
-      "downloads_weekly": 8243,
-      "search_score": 223.44443,
+      "downloads_weekly": 8609,
+      "search_score": 228.51186,
       "quality": 1,
       "maintenance": 1,
       "license_spdx": "MIT",
-      "pushed_at": "2026-12-05T10:17:21.788Z",
+      "pushed_at": "2026-12-14T06:28:58.264Z",
       "created_at": null,
       "language": "JavaScript",
       "topics": [
@@ -1518,11 +1546,11 @@
         "attribution_required": true
       },
       "score": {
-        "total": 96.25,
+        "total": 96.29,
         "parts": {
           "license": 100.0,
           "activity": 100.0,
-          "community": 81.2,
+          "community": 81.4,
           "docs": 100.0,
           "health": 100.0
         }
@@ -1531,39 +1559,27 @@
     {
       "source": "github",
       "query": "rising_apache",
-      "full_name": "ChiefGyk3D/Clouds-Against-Humanity",
-      "name": "Clouds-Against-Humanity",
-      "url": "https://github.com/ChiefGyk3D/Clouds-Against-Humanity",
-      "description": "Learn cloud security by building it! An open-source homelab teaching Zero Trust, DevSecOps, IaC, and cloud architecture from the ground up.",
-      "stars": 4993,
-      "forks": 329,
-      "open_issues": 107,
+      "full_name": "nicholas-fedor/watchtower",
+      "name": "watchtower",
+      "url": "https://github.com/nicholas-fedor/watchtower",
+      "description": "Automate Docker container image updates",
+      "stars": 4990,
+      "forks": 90,
+      "open_issues": 9,
       "license_spdx": "Apache-2.0",
-      "pushed_at": "2026-12-07T15:26:27Z",
-      "created_at": "2026-10-10T17:50:27Z",
-      "language": "Python",
+      "pushed_at": "2026-12-14T23:45:05Z",
+      "created_at": "2025-01-16T23:29:36Z",
+      "language": "Go",
       "topics": [
-        "aws",
-        "azure",
-        "cloud-computing",
-        "cloud-security",
-        "cybersecurity",
-        "devsecops",
-        "digitalocean",
-        "doppler",
-        "gcp",
-        "homelab",
-        "opentofu",
-        "spacelift",
-        "terraform",
-        "threat-modeling",
-        "twingate",
-        "zero-trust"
+        "community-project",
+        "docker",
+        "go",
+        "golang"
       ],
-      "homepage": "",
+      "homepage": "http://watchtower.nickfedor.com/",
       "default_branch": "main",
       "archived": false,
-      "owner": "ChiefGyk3D",
+      "owner": "nicholas-fedor",
       "gate": {
         "spdx": "Apache-2.0",
         "source": "api",
@@ -1574,63 +1590,13 @@
         "attribution_required": true
       },
       "score": {
-        "total": 95.81,
+        "total": 95.71,
         "parts": {
           "license": 100.0,
           "activity": 100.0,
-          "community": 94.1,
-          "docs": 80.0,
-          "health": 100.0
-        }
-      }
-    },
-    {
-      "source": "npm",
-      "query": "terminal ui",
-      "full_name": "@teaui/core",
-      "name": "@teaui/core",
-      "url": "https://github.com/colinta/teaui",
-      "description": "A high-level terminal UI library for Node",
-      "stars": null,
-      "forks": null,
-      "open_issues": null,
-      "downloads_weekly": 3694,
-      "search_score": 232.31593,
-      "quality": 1,
-      "maintenance": 1,
-      "license_spdx": "MIT",
-      "pushed_at": "2026-12-01T19:18:51.975Z",
-      "created_at": null,
-      "language": "JavaScript",
-      "topics": [
-        "curses",
-        "tui",
-        "terminal",
-        "text-ui",
-        "terminal-ui"
-      ],
-      "homepage": "https://github.com/colinta/teaui",
-      "default_branch": "main",
-      "archived": false,
-      "owner": null,
-      "version": "1.31.29",
-      "gate": {
-        "spdx": "MIT",
-        "source": "npm",
-        "status": "allow",
-        "decision": "مؤهّل",
-        "eligible": true,
-        "warning": false,
-        "attribution_required": true
-      },
-      "score": {
-        "total": 95.51,
-        "parts": {
-          "license": 100.0,
-          "activity": 100.0,
-          "community": 77.6,
+          "community": 89.8,
           "docs": 100.0,
-          "health": 100.0
+          "health": 85.0
         }
       }
     },
@@ -1643,9 +1609,9 @@
       "description": "A full stack for bitcoin and blockchain-based applications",
       "stars": 4979,
       "forks": 2135,
-      "open_issues": 112,
+      "open_issues": 106,
       "license_spdx": "MIT",
-      "pushed_at": "2026-12-01T22:46:05Z",
+      "pushed_at": "2026-12-14T22:13:42Z",
       "created_at": "2013-12-17T16:10:28Z",
       "language": "TypeScript",
       "topics": [],
@@ -1674,95 +1640,6 @@
       }
     },
     {
-      "source": "github",
-      "query": "new_promising",
-      "full_name": "browser-use/jev-ultrafast",
-      "name": "jev-ultrafast",
-      "url": "https://github.com/browser-use/jev-ultrafast",
-      "description": "Fastest and cheapest web agent",
-      "stars": 24888,
-      "forks": 1908,
-      "open_issues": 213,
-      "license_spdx": "MIT",
-      "pushed_at": "2026-11-30T08:38:53Z",
-      "created_at": "2026-09-16T21:30:12Z",
-      "language": "Python",
-      "topics": [],
-      "homepage": "https://browser-use.com",
-      "default_branch": "main",
-      "archived": false,
-      "owner": "browser-use",
-      "gate": {
-        "spdx": "MIT",
-        "source": "api",
-        "status": "allow",
-        "decision": "مؤهّل",
-        "eligible": true,
-        "warning": false,
-        "attribution_required": true
-      },
-      "score": {
-        "total": 95.47,
-        "parts": {
-          "license": 100.0,
-          "activity": 100.0,
-          "community": 99.8,
-          "docs": 70.0,
-          "health": 100.0
-        }
-      }
-    },
-    {
-      "source": "github",
-      "query": "tools_active",
-      "full_name": "DietrichGebert/ponytail",
-      "name": "ponytail",
-      "url": "https://github.com/DietrichGebert/ponytail",
-      "description": "Makes your AI agent think like the laziest senior dev in the room. The best code is the code you never wrote.",
-      "stars": 206477,
-      "forks": 11927,
-      "open_issues": 383,
-      "license_spdx": "MIT",
-      "pushed_at": "2026-11-22T02:31:58Z",
-      "created_at": "2026-06-12T00:52:37Z",
-      "language": "JavaScript",
-      "topics": [
-        "agent-skills",
-        "ai-agents",
-        "claude",
-        "claude-code",
-        "claude-code-plugin",
-        "cursor-rules",
-        "developer-tools",
-        "llm",
-        "prompt-engineering",
-        "yagni"
-      ],
-      "homepage": "https://ponytail.dev",
-      "default_branch": "main",
-      "archived": false,
-      "owner": "DietrichGebert",
-      "gate": {
-        "spdx": "MIT",
-        "source": "api",
-        "status": "allow",
-        "decision": "مؤهّل",
-        "eligible": true,
-        "warning": false,
-        "attribution_required": true
-      },
-      "score": {
-        "total": 95.0,
-        "parts": {
-          "license": 100.0,
-          "activity": 80.0,
-          "community": 100.0,
-          "docs": 100.0,
-          "health": 100.0
-        }
-      }
-    },
-    {
       "source": "npm",
       "query": "terminal ui",
       "full_name": "@assistant-ui/react-ink",
@@ -1772,12 +1649,12 @@
       "stars": null,
       "forks": null,
       "open_issues": null,
-      "downloads_weekly": 2091,
-      "search_score": 278.4397,
+      "downloads_weekly": 2846,
+      "search_score": 253.41011,
       "quality": 1,
       "maintenance": 1,
       "license_spdx": "MIT",
-      "pushed_at": "2026-12-03T18:41:23.400Z",
+      "pushed_at": "2026-12-10T10:45:04.887Z",
       "created_at": null,
       "language": "JavaScript",
       "topics": [
@@ -1792,7 +1669,7 @@
       "default_branch": "main",
       "archived": false,
       "owner": null,
-      "version": "0.0.56",
+      "version": "0.0.57",
       "gate": {
         "spdx": "MIT",
         "source": "npm",
@@ -1803,11 +1680,164 @@
         "attribution_required": true
       },
       "score": {
-        "total": 94.99,
+        "total": 95.27,
         "parts": {
           "license": 100.0,
           "activity": 100.0,
-          "community": 75.0,
+          "community": 76.4,
+          "docs": 100.0,
+          "health": 100.0
+        }
+      }
+    },
+    {
+      "source": "github",
+      "query": "rising_mit",
+      "full_name": "coreui/coreui-free-react-admin-template",
+      "name": "coreui-free-react-admin-template",
+      "url": "https://github.com/coreui/coreui-free-react-admin-template",
+      "description": "Free React Admin & Dashboard Template Built for AI-Assisted Development",
+      "stars": 4974,
+      "forks": 2545,
+      "open_issues": 3,
+      "license_spdx": "MIT",
+      "pushed_at": "2026-12-05T19:05:26Z",
+      "created_at": "2017-08-15T09:28:59Z",
+      "language": "JavaScript",
+      "topics": [
+        "admin",
+        "admin-dashboard",
+        "admin-panel",
+        "admin-template",
+        "bootstrap",
+        "bootstrap-5",
+        "bootstrap-theme",
+        "bootstrap5",
+        "css",
+        "dashboard",
+        "dashboard-templates",
+        "html5",
+        "react",
+        "react-admin",
+        "react-admin-dashboard",
+        "react-admin-panel",
+        "react-admin-template",
+        "react-app",
+        "reactjs",
+        "scss"
+      ],
+      "homepage": "https://coreui.io/product/free-react-admin-template/",
+      "default_branch": "main",
+      "archived": false,
+      "owner": "coreui",
+      "gate": {
+        "spdx": "MIT",
+        "source": "api",
+        "status": "allow",
+        "decision": "مؤهّل",
+        "eligible": true,
+        "warning": false,
+        "attribution_required": true
+      },
+      "score": {
+        "total": 94.99,
+        "parts": {
+          "license": 100.0,
+          "activity": 80.0,
+          "community": 100.0,
+          "docs": 100.0,
+          "health": 100.0
+        }
+      }
+    },
+    {
+      "source": "npm",
+      "query": "terminal ui",
+      "full_name": "@teaui/core",
+      "name": "@teaui/core",
+      "url": "https://github.com/colinta/teaui",
+      "description": "A high-level terminal UI library for Node",
+      "stars": null,
+      "forks": null,
+      "open_issues": null,
+      "downloads_weekly": 1733,
+      "search_score": 232.7093,
+      "quality": 1,
+      "maintenance": 1,
+      "license_spdx": "MIT",
+      "pushed_at": "2026-12-08T21:26:38.726Z",
+      "created_at": null,
+      "language": "JavaScript",
+      "topics": [
+        "curses",
+        "tui",
+        "terminal",
+        "text-ui",
+        "terminal-ui"
+      ],
+      "homepage": "https://github.com/colinta/teaui",
+      "default_branch": "main",
+      "archived": false,
+      "owner": null,
+      "version": "1.31.29",
+      "gate": {
+        "spdx": "MIT",
+        "source": "npm",
+        "status": "allow",
+        "decision": "مؤهّل",
+        "eligible": true,
+        "warning": false,
+        "attribution_required": true
+      },
+      "score": {
+        "total": 94.82,
+        "parts": {
+          "license": 100.0,
+          "activity": 100.0,
+          "community": 74.1,
+          "docs": 100.0,
+          "health": 100.0
+        }
+      }
+    },
+    {
+      "source": "github",
+      "query": "rising_mit",
+      "full_name": "react-native-webrtc/react-native-webrtc",
+      "name": "react-native-webrtc",
+      "url": "https://github.com/react-native-webrtc/react-native-webrtc",
+      "description": "The WebRTC module for React Native",
+      "stars": 4996,
+      "forks": 1343,
+      "open_issues": 34,
+      "license_spdx": "MIT",
+      "pushed_at": "2026-12-05T14:15:37Z",
+      "created_at": "2015-09-27T10:57:30Z",
+      "language": "Java",
+      "topics": [
+        "react",
+        "react-native",
+        "webrtc"
+      ],
+      "homepage": "https://react-native-webrtc.discourse.group",
+      "default_branch": "master",
+      "archived": false,
+      "owner": "react-native-webrtc",
+      "gate": {
+        "spdx": "MIT",
+        "source": "api",
+        "status": "allow",
+        "decision": "مؤهّل",
+        "eligible": true,
+        "warning": false,
+        "attribution_required": true
+      },
+      "score": {
+        "total": 94.74,
+        "parts": {
+          "license": 100.0,
+          "activity": 80.0,
+          "community": 98.7,
           "docs": 100.0,
           "health": 100.0
         }
@@ -1823,12 +1853,12 @@
       "stars": null,
       "forks": null,
       "open_issues": null,
-      "downloads_weekly": 219690,
-      "search_score": 238.59892,
+      "downloads_weekly": 204559,
+      "search_score": 244.2684,
       "quality": 1,
       "maintenance": 1,
       "license_spdx": "MIT",
-      "pushed_at": "2026-12-07T06:13:31.287Z",
+      "pushed_at": "2026-12-14T06:28:02.592Z",
       "created_at": null,
       "language": "JavaScript",
       "topics": [],
@@ -1847,11 +1877,11 @@
         "attribution_required": true
       },
       "score": {
-        "total": 94.75,
+        "total": 94.68,
         "parts": {
           "license": 100.0,
           "activity": 100.0,
-          "community": 96.2,
+          "community": 95.9,
           "docs": 70.0,
           "health": 100.0
         }
@@ -1860,25 +1890,29 @@
     {
       "source": "github",
       "query": "rising_apache",
-      "full_name": "googlemaps/google-maps-services-python",
-      "name": "google-maps-services-python",
-      "url": "https://github.com/googlemaps/google-maps-services-python",
-      "description": "Python client library for Google Maps API Web Services",
-      "stars": 4981,
-      "forks": 1358,
-      "open_issues": 84,
+      "full_name": "SwiftOldDriver/iOS-Weekly",
+      "name": "iOS-Weekly",
+      "url": "https://github.com/SwiftOldDriver/iOS-Weekly",
+      "description": "🇨🇳 老司机技术 iOS 周报",
+      "stars": 4991,
+      "forks": 429,
+      "open_issues": 14,
       "license_spdx": "Apache-2.0",
-      "pushed_at": "2026-12-03T09:01:55Z",
-      "created_at": "2014-08-15T04:35:30Z",
-      "language": "Python",
+      "pushed_at": "2026-12-06T16:21:01Z",
+      "created_at": "2017-12-27T03:11:16Z",
+      "language": "JavaScript",
       "topics": [
-        "client-library",
-        "python"
+        "ios",
+        "mobile",
+        "objective-c",
+        "rss",
+        "swift",
+        "weekly"
       ],
-      "homepage": "",
+      "homepage": "https://swiftolddriver.github.io/iOS-Weekly/",
       "default_branch": "master",
       "archived": false,
-      "owner": "googlemaps",
+      "owner": "SwiftOldDriver",
       "gate": {
         "spdx": "Apache-2.0",
         "source": "api",
@@ -1889,115 +1923,11 @@
         "attribution_required": true
       },
       "score": {
-        "total": 94.49,
-        "parts": {
-          "license": 100.0,
-          "activity": 100.0,
-          "community": 98.7,
-          "docs": 65.0,
-          "health": 100.0
-        }
-      }
-    },
-    {
-      "source": "github",
-      "query": "rising_apache",
-      "full_name": "nexu-io/html-video",
-      "name": "html-video",
-      "url": "https://github.com/nexu-io/html-video",
-      "description": "Programmatic video for coding agents — HTML to video on your laptop. Turn HTML, CSS & data into real MP4s with pluggable render engines, 21 templates, AI soundtrack. Apache-2.0, no per-render fees. An official project by the Open Design team.",
-      "stars": 4995,
-      "forks": 608,
-      "open_issues": 58,
-      "license_spdx": "Apache-2.0",
-      "pushed_at": "2026-11-17T06:20:16Z",
-      "created_at": "2026-05-27T02:08:11Z",
-      "language": "HTML",
-      "topics": [
-        "ai-agent",
-        "apache-2",
-        "coding-agent",
-        "css",
-        "ffmpeg",
-        "html",
-        "html-to-video",
-        "hyperframes",
-        "mp4",
-        "open-design",
-        "open-source",
-        "programmatic-video",
-        "video",
-        "video-as-code",
-        "video-generation"
-      ],
-      "homepage": "https://open-design.ai/html-video",
-      "default_branch": "main",
-      "archived": false,
-      "owner": "nexu-io",
-      "gate": {
-        "spdx": "Apache-2.0",
-        "source": "api",
-        "status": "allow",
-        "decision": "مؤهّل",
-        "eligible": true,
-        "warning": false,
-        "attribution_required": true
-      },
-      "score": {
-        "total": 94.22,
+        "total": 93.99,
         "parts": {
           "license": 100.0,
           "activity": 80.0,
-          "community": 96.1,
-          "docs": 100.0,
-          "health": 100.0
-        }
-      }
-    },
-    {
-      "source": "github",
-      "query": "rising_mit",
-      "full_name": "goravel/goravel",
-      "name": "goravel",
-      "url": "https://github.com/goravel/goravel",
-      "description": "The full-featured Golang Development Framework skeleton",
-      "stars": 4982,
-      "forks": 281,
-      "open_issues": 38,
-      "license_spdx": "MIT",
-      "pushed_at": "2026-11-28T08:02:32Z",
-      "created_at": "2021-10-26T11:44:00Z",
-      "language": "Go",
-      "topics": [
-        "api",
-        "framework",
-        "go",
-        "golang",
-        "grpc",
-        "laravel",
-        "microservice",
-        "performance",
-        "web"
-      ],
-      "homepage": "https://goravel.dev",
-      "default_branch": "v1.18.x",
-      "archived": false,
-      "owner": "goravel",
-      "gate": {
-        "spdx": "MIT",
-        "source": "api",
-        "status": "allow",
-        "decision": "مؤهّل",
-        "eligible": true,
-        "warning": false,
-        "attribution_required": true
-      },
-      "score": {
-        "total": 93.7,
-        "parts": {
-          "license": 100.0,
-          "activity": 80.0,
-          "community": 93.5,
+          "community": 94.9,
           "docs": 100.0,
           "health": 100.0
         }
@@ -2010,7 +1940,7 @@
       "name": "tsdoc",
       "url": "https://github.com/microsoft/tsdoc",
       "description": "A doc comment standard for TypeScript",
-      "stars": 4978,
+      "stars": 4977,
       "forks": 168,
       "open_issues": 156,
       "license_spdx": "MIT",
@@ -2060,11 +1990,11 @@
       "name": "Strata",
       "url": "https://github.com/Niko1221/Strata",
       "description": "Big AI models on any consumer hardware: one-click install for Windows / Linux / Mac. Strata inference engine supports all Intel, AMD, Nvidia and Apple hardware.",
-      "stars": 55870,
-      "forks": 6451,
-      "open_issues": 2522,
+      "stars": 63502,
+      "forks": 7110,
+      "open_issues": 2698,
       "license_spdx": "MIT",
-      "pushed_at": "2026-12-05T21:13:44Z",
+      "pushed_at": "2026-12-14T21:24:52Z",
       "created_at": "2026-09-24T16:40:20Z",
       "language": "C++",
       "topics": [],
@@ -2099,11 +2029,11 @@
       "name": "nxnative",
       "url": "https://github.com/seedds/nxnative",
       "description": "Switch games running natively on iPhone, iPad and Mac: an NSP folder becomes an unsigned IPA (NSO rewriter, Horizon HLE host, NVN→Metal)",
-      "stars": 17401,
-      "forks": 3224,
-      "open_issues": 523,
+      "stars": 17713,
+      "forks": 3271,
+      "open_issues": 253,
       "license_spdx": "MIT",
-      "pushed_at": "2026-12-07T17:58:54Z",
+      "pushed_at": "2026-12-14T23:34:44Z",
       "created_at": "2026-10-13T05:20:14Z",
       "language": "Objective-C",
       "topics": [],
@@ -2133,94 +2063,16 @@
     },
     {
       "source": "github",
-      "query": "new_promising",
-      "full_name": "robbietilton/Compositor",
-      "name": "Compositor",
-      "url": "https://github.com/robbietilton/Compositor",
-      "description": "The Photoshop alternative for Mac",
-      "stars": 19070,
-      "forks": 1894,
-      "open_issues": 17,
-      "license_spdx": "MIT",
-      "pushed_at": "2026-12-06T23:46:39Z",
-      "created_at": "2026-09-16T20:35:54Z",
-      "language": "Swift",
-      "topics": [],
-      "homepage": null,
-      "default_branch": "main",
-      "archived": false,
-      "owner": "robbietilton",
-      "gate": {
-        "spdx": "MIT",
-        "source": "api",
-        "status": "allow",
-        "decision": "مؤهّل",
-        "eligible": true,
-        "warning": false,
-        "attribution_required": true
-      },
-      "score": {
-        "total": 92.46,
-        "parts": {
-          "license": 100.0,
-          "activity": 100.0,
-          "community": 99.8,
-          "docs": 50.0,
-          "health": 100.0
-        }
-      }
-    },
-    {
-      "source": "github",
-      "query": "new_promising",
-      "full_name": "janestreet/agent_skills",
-      "name": "agent_skills",
-      "url": "https://github.com/janestreet/agent_skills",
-      "description": "Agent skills",
-      "stars": 17542,
-      "forks": 1165,
-      "open_issues": 3,
-      "license_spdx": "MIT",
-      "pushed_at": "2026-11-30T15:10:47Z",
-      "created_at": "2026-11-03T16:50:21Z",
-      "language": null,
-      "topics": [],
-      "homepage": "",
-      "default_branch": "master",
-      "archived": false,
-      "owner": "janestreet",
-      "gate": {
-        "spdx": "MIT",
-        "source": "api",
-        "status": "allow",
-        "decision": "مؤهّل",
-        "eligible": true,
-        "warning": false,
-        "attribution_required": true
-      },
-      "score": {
-        "total": 92.14,
-        "parts": {
-          "license": 100.0,
-          "activity": 100.0,
-          "community": 98.2,
-          "docs": 50.0,
-          "health": 100.0
-        }
-      }
-    },
-    {
-      "source": "github",
       "query": "rising_mit",
       "full_name": "go-mysql-org/go-mysql",
       "name": "go-mysql",
       "url": "https://github.com/go-mysql-org/go-mysql",
       "description": "a powerful mysql toolset with Go",
-      "stars": 4980,
-      "forks": 1103,
+      "stars": 4979,
+      "forks": 1105,
       "open_issues": 160,
       "license_spdx": "MIT",
-      "pushed_at": "2026-12-07T01:50:38Z",
+      "pushed_at": "2026-12-10T06:12:57Z",
       "created_at": "2014-02-21T01:56:45Z",
       "language": "Go",
       "topics": [],
@@ -2249,6 +2101,84 @@
       }
     },
     {
+      "source": "github",
+      "query": "rising_apache",
+      "full_name": "apple/swift-protobuf",
+      "name": "swift-protobuf",
+      "url": "https://github.com/apple/swift-protobuf",
+      "description": "Plugin and runtime library for using protobuf with Swift",
+      "stars": 4980,
+      "forks": 549,
+      "open_issues": 60,
+      "license_spdx": "Apache-2.0",
+      "pushed_at": "2026-12-14T21:54:57Z",
+      "created_at": "2016-09-02T00:51:55Z",
+      "language": "Swift",
+      "topics": [],
+      "homepage": "",
+      "default_branch": "main",
+      "archived": false,
+      "owner": "apple",
+      "gate": {
+        "spdx": "Apache-2.0",
+        "source": "api",
+        "status": "allow",
+        "decision": "مؤهّل",
+        "eligible": true,
+        "warning": false,
+        "attribution_required": true
+      },
+      "score": {
+        "total": 91.64,
+        "parts": {
+          "license": 100.0,
+          "activity": 100.0,
+          "community": 95.7,
+          "docs": 50.0,
+          "health": 100.0
+        }
+      }
+    },
+    {
+      "source": "github",
+      "query": "rising_mit",
+      "full_name": "Chlumsky/msdfgen",
+      "name": "msdfgen",
+      "url": "https://github.com/Chlumsky/msdfgen",
+      "description": "Multi-channel signed distance field generator",
+      "stars": 4987,
+      "forks": 523,
+      "open_issues": 8,
+      "license_spdx": "MIT",
+      "pushed_at": "2026-12-14T15:08:01Z",
+      "created_at": "2016-04-24T13:03:47Z",
+      "language": "C++",
+      "topics": [],
+      "homepage": "",
+      "default_branch": "master",
+      "archived": false,
+      "owner": "Chlumsky",
+      "gate": {
+        "spdx": "MIT",
+        "source": "api",
+        "status": "allow",
+        "decision": "مؤهّل",
+        "eligible": true,
+        "warning": false,
+        "attribution_required": true
+      },
+      "score": {
+        "total": 91.61,
+        "parts": {
+          "license": 100.0,
+          "activity": 100.0,
+          "community": 95.6,
+          "docs": 50.0,
+          "health": 100.0
+        }
+      }
+    },
+    {
       "source": "npm",
       "query": "developer tools cli",
       "full_name": "@klips-tooling/bot-cli",
@@ -2258,12 +2188,12 @@
       "stars": null,
       "forks": null,
       "open_issues": null,
-      "downloads_weekly": 38,
-      "search_score": 133.98665,
+      "downloads_weekly": 30,
+      "search_score": 132.33955,
       "quality": 1,
       "maintenance": 1,
       "license_spdx": "Apache-2.0",
-      "pushed_at": "2026-12-02T12:41:08.405Z",
+      "pushed_at": "2026-12-09T12:46:10.295Z",
       "created_at": null,
       "language": "JavaScript",
       "topics": [
@@ -2296,12 +2226,56 @@
         "attribution_required": true
       },
       "score": {
-        "total": 91.35,
+        "total": 91.14,
         "parts": {
           "license": 100.0,
           "activity": 100.0,
-          "community": 56.8,
+          "community": 55.7,
           "docs": 100.0,
+          "health": 100.0
+        }
+      }
+    },
+    {
+      "source": "npm",
+      "query": "local-first",
+      "full_name": "@fragno-dev/lofi",
+      "name": "@fragno-dev/lofi",
+      "url": "https://github.com/rejot-dev/fragno",
+      "description": "Fragno local-first client",
+      "stars": null,
+      "forks": null,
+      "open_issues": null,
+      "downloads_weekly": 3786,
+      "search_score": 260.39813,
+      "quality": 1,
+      "maintenance": 1,
+      "license_spdx": "MIT",
+      "pushed_at": "2026-12-14T16:59:10.223Z",
+      "created_at": null,
+      "language": "JavaScript",
+      "topics": [],
+      "homepage": "https://fragno.dev",
+      "default_branch": "main",
+      "archived": false,
+      "owner": null,
+      "version": "0.0.1",
+      "gate": {
+        "spdx": "MIT",
+        "source": "npm",
+        "status": "allow",
+        "decision": "مؤهّل",
+        "eligible": true,
+        "warning": false,
+        "attribution_required": true
+      },
+      "score": {
+        "total": 91.03,
+        "parts": {
+          "license": 100.0,
+          "activity": 100.0,
+          "community": 77.7,
+          "docs": 70.0,
           "health": 100.0
         }
       }
@@ -2313,7 +2287,7 @@
       "name": "OpenAgentsControl",
       "url": "https://github.com/darrenhinde/OpenAgentsControl",
       "description": "AI agent framework for plan-first development workflows with approval-based execution. Multi-language support (TypeScript, Python, Go, Rust) with automatic testing, code review, and validation built for OpenCode",
-      "stars": 4995,
+      "stars": 5000,
       "forks": 395,
       "open_issues": 69,
       "license_spdx": "MIT",
@@ -2356,32 +2330,32 @@
       }
     },
     {
-      "source": "npm",
-      "query": "local-first",
-      "full_name": "@fragno-dev/lofi",
-      "name": "@fragno-dev/lofi",
-      "url": "https://github.com/rejot-dev/fragno",
-      "description": "Fragno local-first client",
-      "stars": null,
-      "forks": null,
-      "open_issues": null,
-      "downloads_weekly": 3350,
-      "search_score": 263.65848,
-      "quality": 1,
-      "maintenance": 1,
+      "source": "github",
+      "query": "rising_mit",
+      "full_name": "KKKKhazix/human-writing",
+      "name": "human-writing",
+      "url": "https://github.com/KKKKhazix/human-writing",
+      "description": "让 AI 写的中文读起来像一个具体的人在说话。通用创作与改稿 Skill，开箱即用。",
+      "stars": 4984,
+      "forks": 388,
+      "open_issues": 0,
       "license_spdx": "MIT",
-      "pushed_at": "2026-12-07T12:24:08.893Z",
-      "created_at": null,
-      "language": "JavaScript",
-      "topics": [],
-      "homepage": "https://fragno.dev",
+      "pushed_at": "2026-11-15T14:19:27Z",
+      "created_at": "2026-08-05T01:19:41Z",
+      "language": "Python",
+      "topics": [
+        "agent-skills",
+        "chinese-writing",
+        "creative-writing",
+        "writing-skill"
+      ],
+      "homepage": null,
       "default_branch": "main",
       "archived": false,
-      "owner": null,
-      "version": "0.0.1",
+      "owner": "KKKKhazix",
       "gate": {
         "spdx": "MIT",
-        "source": "npm",
+        "source": "api",
         "status": "allow",
         "decision": "مؤهّل",
         "eligible": true,
@@ -2392,9 +2366,59 @@
         "total": 90.92,
         "parts": {
           "license": 100.0,
+          "activity": 80.0,
+          "community": 94.6,
+          "docs": 80.0,
+          "health": 100.0
+        }
+      }
+    },
+    {
+      "source": "npm",
+      "query": "local-first",
+      "full_name": "fence-cli",
+      "name": "fence-cli",
+      "url": "https://github.com/22elix3r/fence",
+      "description": "Local-first filesystem recovery for coding-agent sessions",
+      "stars": null,
+      "forks": null,
+      "open_issues": null,
+      "downloads_weekly": 17,
+      "search_score": 259.0595,
+      "quality": 1,
+      "maintenance": 1,
+      "license_spdx": "MIT OR Apache-2.0",
+      "pushed_at": "2026-12-10T10:41:34.374Z",
+      "created_at": null,
+      "language": "JavaScript",
+      "topics": [
+        "filesystem",
+        "snapshot",
+        "recovery",
+        "git",
+        "cli"
+      ],
+      "homepage": "https://github.com/22elix3r/fence",
+      "default_branch": "main",
+      "archived": false,
+      "owner": null,
+      "version": "0.1.0-alpha.2",
+      "gate": {
+        "spdx": "MIT OR Apache-2.0",
+        "source": "npm",
+        "status": "allow",
+        "decision": "مؤهّل",
+        "eligible": true,
+        "warning": false,
+        "attribution_required": true
+      },
+      "score": {
+        "total": 90.64,
+        "parts": {
+          "license": 100.0,
           "activity": 100.0,
-          "community": 77.1,
-          "docs": 70.0,
+          "community": 53.2,
+          "docs": 100.0,
           "health": 100.0
         }
       }
@@ -2406,7 +2430,7 @@
       "name": "muzei",
       "url": "https://github.com/muzei/muzei",
       "description": "Muzei Live Wallpaper for Android",
-      "stars": 4979,
+      "stars": 4981,
       "forks": 949,
       "open_issues": 40,
       "license_spdx": "Apache-2.0",
@@ -2445,9 +2469,9 @@
       "name": "anatomy",
       "url": "https://github.com/wheresryan22/anatomy",
       "description": "An agent skill for creating detailed, interactive isometric illustrations of real-world machines and complex systems. Generates polished SVGs with optional WebGL shaders and 3D effects.",
-      "stars": 30736,
-      "forks": 2639,
-      "open_issues": 73,
+      "stars": 31502,
+      "forks": 2716,
+      "open_issues": 76,
       "license_spdx": "MIT",
       "pushed_at": "2026-10-18T20:20:24Z",
       "created_at": "2026-10-08T10:12:49Z",
@@ -2489,9 +2513,9 @@
       "name": "awesome-opus5-5-videos",
       "url": "https://github.com/yihui-dev/awesome-opus5-5-videos",
       "description": "A growing collection of viral videos made with Claude Opus 5.5 and the prompts behind them. Watch each original next to a live remake on Skillry. Updated regularly.",
-      "stars": 17319,
-      "forks": 1873,
-      "open_issues": 13,
+      "stars": 17838,
+      "forks": 1923,
+      "open_issues": 14,
       "license_spdx": "MIT",
       "pushed_at": "2026-10-13T14:46:44Z",
       "created_at": "2026-09-27T06:19:36Z",
@@ -2521,12 +2545,93 @@
         "attribution_required": true
       },
       "score": {
-        "total": 89.96,
+        "total": 89.97,
         "parts": {
           "license": 100.0,
           "activity": 60.0,
-          "community": 99.8,
+          "community": 99.9,
           "docs": 100.0,
+          "health": 100.0
+        }
+      }
+    },
+    {
+      "source": "github",
+      "query": "rising_apache",
+      "full_name": "googlemaps/google-maps-services-python",
+      "name": "google-maps-services-python",
+      "url": "https://github.com/googlemaps/google-maps-services-python",
+      "description": "Python client library for Google Maps API Web Services",
+      "stars": 4980,
+      "forks": 1360,
+      "open_issues": 84,
+      "license_spdx": "Apache-2.0",
+      "pushed_at": "2026-12-03T09:01:55Z",
+      "created_at": "2014-08-15T04:35:30Z",
+      "language": "Python",
+      "topics": [
+        "client-library",
+        "python"
+      ],
+      "homepage": "",
+      "default_branch": "master",
+      "archived": false,
+      "owner": "googlemaps",
+      "gate": {
+        "spdx": "Apache-2.0",
+        "source": "api",
+        "status": "allow",
+        "decision": "مؤهّل",
+        "eligible": true,
+        "warning": false,
+        "attribution_required": true
+      },
+      "score": {
+        "total": 89.49,
+        "parts": {
+          "license": 100.0,
+          "activity": 80.0,
+          "community": 98.7,
+          "docs": 65.0,
+          "health": 100.0
+        }
+      }
+    },
+    {
+      "source": "github",
+      "query": "new_promising",
+      "full_name": "janestreet/agent_skills",
+      "name": "agent_skills",
+      "url": "https://github.com/janestreet/agent_skills",
+      "description": "Agent skills",
+      "stars": 18919,
+      "forks": 1277,
+      "open_issues": 5,
+      "license_spdx": "MIT",
+      "pushed_at": "2026-11-30T15:10:47Z",
+      "created_at": "2026-11-03T16:50:21Z",
+      "language": null,
+      "topics": [],
+      "homepage": "",
+      "default_branch": "master",
+      "archived": false,
+      "owner": "janestreet",
+      "gate": {
+        "spdx": "MIT",
+        "source": "api",
+        "status": "allow",
+        "decision": "مؤهّل",
+        "eligible": true,
+        "warning": false,
+        "attribution_required": true
+      },
+      "score": {
+        "total": 87.21,
+        "parts": {
+          "license": 100.0,
+          "activity": 80.0,
+          "community": 98.5,
+          "docs": 50.0,
           "health": 100.0
         }
       }
@@ -2541,12 +2646,12 @@
       "stars": null,
       "forks": null,
       "open_issues": null,
-      "downloads_weekly": 351,
-      "search_score": 244.08047,
+      "downloads_weekly": 22,
+      "search_score": 240.92224,
       "quality": 1,
       "maintenance": 1,
       "license_spdx": "MIT",
-      "pushed_at": "2026-12-04T20:31:38.297Z",
+      "pushed_at": "2026-12-11T20:36:28.425Z",
       "created_at": null,
       "language": "JavaScript",
       "topics": [],
@@ -2565,90 +2670,12 @@
         "attribution_required": true
       },
       "score": {
-        "total": 88.86,
+        "total": 86.37,
         "parts": {
           "license": 100.0,
           "activity": 100.0,
-          "community": 66.8,
+          "community": 54.3,
           "docs": 70.0,
-          "health": 100.0
-        }
-      }
-    },
-    {
-      "source": "github",
-      "query": "rising_apache",
-      "full_name": "anthropics/claude-plugins-community",
-      "name": "claude-plugins-community",
-      "url": "https://github.com/anthropics/claude-plugins-community",
-      "description": "Community plugin marketplace for Claude Cowork and Claude Code. Read-only mirror — submit plugins at clau.de/plugin-directory-submission.",
-      "stars": 4994,
-      "forks": 375,
-      "open_issues": 780,
-      "license_spdx": "Apache-2.0",
-      "pushed_at": "2026-12-03T17:22:26Z",
-      "created_at": "2026-03-20T02:20:30Z",
-      "language": "JavaScript",
-      "topics": [],
-      "homepage": null,
-      "default_branch": "main",
-      "archived": false,
-      "owner": "anthropics",
-      "gate": {
-        "spdx": "Apache-2.0",
-        "source": "api",
-        "status": "allow",
-        "decision": "مؤهّل",
-        "eligible": true,
-        "warning": false,
-        "attribution_required": true
-      },
-      "score": {
-        "total": 88.77,
-        "parts": {
-          "license": 100.0,
-          "activity": 100.0,
-          "community": 94.5,
-          "docs": 50.0,
-          "health": 82.5
-        }
-      }
-    },
-    {
-      "source": "github",
-      "query": "rising_mit",
-      "full_name": "Chlumsky/msdfgen",
-      "name": "msdfgen",
-      "url": "https://github.com/Chlumsky/msdfgen",
-      "description": "Multi-channel signed distance field generator",
-      "stars": 4982,
-      "forks": 522,
-      "open_issues": 8,
-      "license_spdx": "MIT",
-      "pushed_at": "2026-11-11T19:32:22Z",
-      "created_at": "2016-04-24T13:03:47Z",
-      "language": "C++",
-      "topics": [],
-      "homepage": "",
-      "default_branch": "master",
-      "archived": false,
-      "owner": "Chlumsky",
-      "gate": {
-        "spdx": "MIT",
-        "source": "api",
-        "status": "allow",
-        "decision": "مؤهّل",
-        "eligible": true,
-        "warning": false,
-        "attribution_required": true
-      },
-      "score": {
-        "total": 86.61,
-        "parts": {
-          "license": 100.0,
-          "activity": 80.0,
-          "community": 95.6,
-          "docs": 50.0,
           "health": 100.0
         }
       }
@@ -2660,8 +2687,8 @@
       "name": "dsh-superagent-prototype",
       "url": "https://github.com/deepseek-ai/dsh-superagent-prototype",
       "description": "Towards a More Autonomous Agent System",
-      "stars": 25264,
-      "forks": 3202,
+      "stars": 25502,
+      "forks": 3244,
       "open_issues": 0,
       "license_spdx": "MIT",
       "pushed_at": "2026-11-03T09:29:14Z",
@@ -2699,11 +2726,11 @@
       "name": "dsh-our-free-model",
       "url": "https://github.com/Ebony-Vinyl/dsh-our-free-model",
       "description": "在 dsh 里装上这个插件即可，无需登录、注册或填 API Key，就能使用包括 DeepSeek V4.1 Flash、Kimi K3 在内的前沿模型——完全免费，不限量。 All you do is install this plugin in dsh: no login, no sign-up, no API key — the frontier models are just there, DeepSeek V4.1 Flash and Kimi K3 among them. Completely free, with no usage cap.",
-      "stars": 95623,
-      "forks": 2736,
-      "open_issues": 129,
+      "stars": 98323,
+      "forks": 2843,
+      "open_issues": 141,
       "license_spdx": "NOASSERTION",
-      "pushed_at": "2026-12-07T15:55:24Z",
+      "pushed_at": "2026-12-14T02:54:10Z",
       "created_at": "2026-09-24T16:17:19Z",
       "language": "JavaScript",
       "topics": [
@@ -2752,12 +2779,12 @@
       "stars": null,
       "forks": null,
       "open_issues": null,
-      "downloads_weekly": 3,
-      "search_score": 115.97718,
+      "downloads_weekly": 21,
+      "search_score": 130.87526,
       "quality": 1,
       "maintenance": 1,
       "license_spdx": "GNU-3",
-      "pushed_at": "2026-12-02T20:06:40.701Z",
+      "pushed_at": "2026-12-09T20:11:30.675Z",
       "created_at": null,
       "language": "JavaScript",
       "topics": [],
@@ -2776,11 +2803,11 @@
         "attribution_required": false
       },
       "score": {
-        "total": 59.77,
+        "total": 61.33,
         "parts": {
           "license": 0.0,
           "activity": 100.0,
-          "community": 46.3,
+          "community": 54.1,
           "docs": 70.0,
           "health": 100.0
         }
@@ -2796,12 +2823,12 @@
       "stars": null,
       "forks": null,
       "open_issues": null,
-      "downloads_weekly": 1786,
-      "search_score": 154.17064,
+      "downloads_weekly": 1744,
+      "search_score": 156.40169,
       "quality": 1,
       "maintenance": 1,
       "license_spdx": null,
-      "pushed_at": "2026-12-07T13:35:30.001Z",
+      "pushed_at": "2026-12-10T09:41:03.740Z",
       "created_at": null,
       "language": "JavaScript",
       "topics": [],
@@ -2809,7 +2836,7 @@
       "default_branch": "main",
       "archived": false,
       "owner": null,
-      "version": "11.34.2",
+      "version": "11.35.0",
       "gate": {
         "spdx": null,
         "source": "none",
@@ -2820,11 +2847,11 @@
         "attribution_required": false
       },
       "score": {
-        "total": 59.35,
+        "total": 59.33,
         "parts": {
           "license": 0.0,
           "activity": 100.0,
-          "community": 74.2,
+          "community": 74.1,
           "docs": 30.0,
           "health": 100.0
         }
@@ -2862,6 +2889,54 @@
   "errors": [],
   "forged": [
     {
+      "full_name": "KnifeLemon/Filee",
+      "status": "forged",
+      "path": "experiments/KnifeLemon__Filee",
+      "signals": {
+        "file_count": 1687,
+        "languages": [
+          "csharp",
+          "python",
+          "javascript"
+        ],
+        "manifests": [
+          "python"
+        ],
+        "tests": true,
+        "ci": true,
+        "docker": false,
+        "readme_bytes": 20937,
+        "license_file": true,
+        "docs": true,
+        "contributing": true
+      },
+      "ideas": 6,
+      "card": "experiments/KnifeLemon__Filee/PROTOTYPE.md"
+    },
+    {
+      "full_name": "kingcharleslzy-ai/dsh-purge",
+      "status": "forged",
+      "path": "experiments/kingcharleslzy-ai__dsh-purge",
+      "signals": {
+        "file_count": 628,
+        "languages": [
+          "javascript"
+        ],
+        "manifests": [
+          "node"
+        ],
+        "tests": true,
+        "ci": true,
+        "docker": false,
+        "readme_bytes": 28239,
+        "license_file": true,
+        "docs": true,
+        "contributing": false
+      },
+      "ideas": 6,
+      "card": "experiments/kingcharleslzy-ai__dsh-purge/PROTOTYPE.md"
+    },
+    {
       "full_name": "affaan-m/ECC",
       "status": "forged",
       "path": "experiments/affaan-m__ECC",
@@ -2888,60 +2963,6 @@
       },
       "ideas": 9,
       "card": "experiments/affaan-m__ECC/PROTOTYPE.md"
-    },
-    {
-      "full_name": "Graphify-Labs/graphify",
-      "status": "forged",
-      "path": "experiments/Graphify-Labs__graphify",
-      "signals": {
-        "file_count": 1413,
-        "languages": [
-          "python",
-          "typescript",
-          "csharp"
-        ],
-        "manifests": [
-          "python",
-          "node",
-          "rust"
-        ],
-        "tests": true,
-        "ci": true,
-        "docker": true,
-        "readme_bytes": 45232,
-        "license_file": true,
-        "docs": true,
-        "contributing": true
-      },
-      "ideas": 9,
-      "card": "experiments/Graphify-Labs__graphify/PROTOTYPE.md"
-    },
-    {
-      "full_name": "tt-a1i/archify",
-      "status": "forged",
-      "path": "experiments/tt-a1i__archify",
-      "signals": {
-        "file_count": 2333,
-        "languages": [
-          "javascript",
-          "typescript",
-          "python"
-        ],
-        "manifests": [
-          "node",
-          "rust",
-          "java"
-        ],
-        "tests": true,
-        "ci": true,
-        "docker": false,
-        "readme_bytes": 42609,
-        "license_file": true,
-        "docs": true,
-        "contributing": true
-      },
-      "ideas": 7,
-      "card": "experiments/tt-a1i__archify/PROTOTYPE.md"
     }
   ]
 }

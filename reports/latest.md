@@ -1,5 +1,5 @@
 # 📊 تقرير OpenForge التشغيلي
-> تاريخ التوليد: 2026-12-07T18:11:39+00:00 · مرشّحون مفحوصون: **58** · مسبوك فعلياً: **3**
+> تاريخ التوليد: 2026-12-15T00:13:45+00:00 · مرشّحون مفحوصون: **58** · مسبوك فعلياً: **3**
 
 ## 1. حالة المنصات
 
@@ -23,41 +23,41 @@
 
 | # | المشروع | المصدر | النجوم/التنزيلات | الرخصة | آخر نشاط | الدرجة | القرار |
 |---|---------|--------|------------------|--------|----------|--------|--------|
-| 1 | [affaan-m/ECC](https://github.com/affaan-m/ECC) | github | 318,220 | 🟢 `MIT` (سماحية) | اليوم | **100.0** | مؤهّل |
-| 2 | [Graphify-Labs/graphify](https://github.com/Graphify-Labs/graphify) | github | 158,108 | 🟢 `Apache-2.0` (سماحية) | أمس | **100.0** | مؤهّل |
-| 3 | [tt-a1i/archify](https://github.com/tt-a1i/archify) | github | 105,182 | 🟢 `Apache-2.0` (سماحية) | اليوم | **100.0** | مؤهّل |
-| 4 | [puppeteer/puppeteer](https://github.com/puppeteer/puppeteer) | github | 95,942 | 🟢 `Apache-2.0` (سماحية) | اليوم | **100.0** | مؤهّل |
-| 5 | [OpenHands/OpenHands](https://github.com/OpenHands/OpenHands) | github | 95,072 | 🟢 `MIT` (سماحية) | اليوم | **100.0** | مؤهّل |
-| 6 | [rtk-ai/rtk](https://github.com/rtk-ai/rtk) | github | 89,037 | 🟢 `Apache-2.0` (سماحية) | اليوم | **100.0** | مؤهّل |
-| 7 | [hoppscotch/hoppscotch](https://github.com/hoppscotch/hoppscotch) | github | 81,059 | 🟢 `MIT` (سماحية) | قبل 7 يوم | **100.0** | مؤهّل |
-| 8 | [@oh-my-pi/pi-tui](https://github.com/can1357/oh-my-pi) | npm | 786,798/أسبوع | 🟢 `MIT` (سماحية) | اليوم | **100.0** | مؤهّل |
-| 9 | [KnifeLemon/Filee](https://github.com/KnifeLemon/Filee) | github | 34,547 | 🟢 `MIT` (سماحية) | اليوم | **99.99** | مؤهّل |
-| 10 | [react-native-webrtc/react-native-webrtc](https://github.com/react-native-webrtc/react-native-webrtc) | github | 4,996 | 🟢 `MIT` (سماحية) | قبل 2 يوم | **99.74** | مؤهّل |
-| 11 | [apache/dubbo-go](https://github.com/apache/dubbo-go) | github | 4,991 | 🟢 `Apache-2.0` (سماحية) | اليوم | **99.58** | مؤهّل |
-| 12 | [@bastani/atomic-tui](https://github.com/bastani-inc/atomic) | npm | 206,797/أسبوع | 🟢 `MIT` (سماحية) | اليوم | **99.19** | مؤهّل |
-| 13 | [update-browserslist-db](https://github.com/browserslist/update-db) | npm | 281,222,021/أسبوع | 🟢 `MIT` (سماحية) | اليوم | **99.05** | مؤهّل |
-| 14 | [ddnexus/pagy](https://github.com/ddnexus/pagy) | github | 4,999 | 🟢 `MIT` (سماحية) | قبل 3 يوم | **99.01** | مؤهّل |
-| 15 | [prisma](https://github.com/prisma/prisma-cli) | npm | 26,714,599/أسبوع | 🟢 `Apache-2.0` (سماحية) | اليوم | **99.0** | مؤهّل |
+| 1 | [KnifeLemon/Filee](https://github.com/KnifeLemon/Filee) | github | 36,238 | 🟢 `MIT` (سماحية) | قبل 3 يوم | **100.0** | مؤهّل |
+| 2 | [kingcharleslzy-ai/dsh-purge](https://github.com/kingcharleslzy-ai/dsh-purge) | github | 18,054 | 🟢 `MIT` (سماحية) | أمس | **100.0** | مؤهّل |
+| 3 | [affaan-m/ECC](https://github.com/affaan-m/ECC) | github | 322,932 | 🟢 `MIT` (سماحية) | اليوم | **100.0** | مؤهّل |
+| 4 | [DietrichGebert/ponytail](https://github.com/DietrichGebert/ponytail) | github | 213,170 | 🟢 `MIT` (سماحية) | اليوم | **100.0** | مؤهّل |
+| 5 | [Graphify-Labs/graphify](https://github.com/Graphify-Labs/graphify) | github | 160,971 | 🟢 `Apache-2.0` (سماحية) | أمس | **100.0** | مؤهّل |
+| 6 | [tt-a1i/archify](https://github.com/tt-a1i/archify) | github | 110,330 | 🟢 `Apache-2.0` (سماحية) | اليوم | **100.0** | مؤهّل |
+| 7 | [puppeteer/puppeteer](https://github.com/puppeteer/puppeteer) | github | 95,961 | 🟢 `Apache-2.0` (سماحية) | اليوم | **100.0** | مؤهّل |
+| 8 | [OpenHands/OpenHands](https://github.com/OpenHands/OpenHands) | github | 95,554 | 🟢 `MIT` (سماحية) | اليوم | **100.0** | مؤهّل |
+| 9 | [rtk-ai/rtk](https://github.com/rtk-ai/rtk) | github | 89,892 | 🟢 `Apache-2.0` (سماحية) | اليوم | **100.0** | مؤهّل |
+| 10 | [hoppscotch/hoppscotch](https://github.com/hoppscotch/hoppscotch) | github | 81,107 | 🟢 `MIT` (سماحية) | اليوم | **100.0** | مؤهّل |
+| 11 | [@oh-my-pi/pi-tui](https://github.com/can1357/oh-my-pi) | npm | 762,746/أسبوع | 🟢 `MIT` (سماحية) | اليوم | **100.0** | مؤهّل |
+| 12 | [keiyoushi/extensions-source](https://github.com/keiyoushi/extensions-source) | github | 4,989 | 🟢 `Apache-2.0` (سماحية) | اليوم | **99.97** | مؤهّل |
+| 13 | [erkamyaman/rust-anything](https://github.com/erkamyaman/rust-anything) | github | 16,762 | 🟢 `MIT` (سماحية) | اليوم | **99.78** | مؤهّل |
+| 14 | [@bastani/atomic-tui](https://github.com/bastani-inc/atomic) | npm | 344,824/أسبوع | 🟢 `MIT` (سماحية) | اليوم | **99.66** | مؤهّل |
+| 15 | [JodaOrg/joda-time](https://github.com/JodaOrg/joda-time) | github | 4,978 | 🟢 `Apache-2.0` (سماحية) | قبل 2 يوم | **99.56** | مؤهّل |
 
 ## 4. النماذج المُختبَرة فعلياً (المسبك)
+
+### 🧪 KnifeLemon/Filee
+- المسار: `experiments/KnifeLemon__Filee`
+- بطاقة النموذج: `experiments/KnifeLemon__Filee/PROTOTYPE.md`
+- إشارات: اختبارات=✅ · CI=✅ · Docker=❌ · ملفات=1687
+- أفكار تجربة مولّدة: 6
+
+### 🧪 kingcharleslzy-ai/dsh-purge
+- المسار: `experiments/kingcharleslzy-ai__dsh-purge`
+- بطاقة النموذج: `experiments/kingcharleslzy-ai__dsh-purge/PROTOTYPE.md`
+- إشارات: اختبارات=✅ · CI=✅ · Docker=❌ · ملفات=628
+- أفكار تجربة مولّدة: 6
 
 ### 🧪 affaan-m/ECC
 - المسار: `experiments/affaan-m__ECC`
 - بطاقة النموذج: `experiments/affaan-m__ECC/PROTOTYPE.md`
 - إشارات: اختبارات=✅ · CI=✅ · Docker=✅ · ملفات=4951
 - أفكار تجربة مولّدة: 9
-
-### 🧪 Graphify-Labs/graphify
-- المسار: `experiments/Graphify-Labs__graphify`
-- بطاقة النموذج: `experiments/Graphify-Labs__graphify/PROTOTYPE.md`
-- إشارات: اختبارات=✅ · CI=✅ · Docker=✅ · ملفات=1413
-- أفكار تجربة مولّدة: 9
-
-### 🧪 tt-a1i/archify
-- المسار: `experiments/tt-a1i__archify`
-- بطاقة النموذج: `experiments/tt-a1i__archify/PROTOTYPE.md`
-- إشارات: اختبارات=✅ · CI=✅ · Docker=❌ · ملفات=2333
-- أفكار تجربة مولّدة: 7
 
 
 ## 5. التوصيات
@@ -71,61 +71,61 @@
 
 | # | المشروع | المصدر | الدرجة | الرخصة |
 |---|---------|--------|--------|--------|
-| 1 | affaan-m/ECC | github | 100.0 | MIT |
-| 2 | Graphify-Labs/graphify | github | 100.0 | Apache-2.0 |
-| 3 | tt-a1i/archify | github | 100.0 | Apache-2.0 |
-| 4 | puppeteer/puppeteer | github | 100.0 | Apache-2.0 |
-| 5 | OpenHands/OpenHands | github | 100.0 | MIT |
-| 6 | rtk-ai/rtk | github | 100.0 | Apache-2.0 |
-| 7 | hoppscotch/hoppscotch | github | 100.0 | MIT |
-| 8 | @oh-my-pi/pi-tui | npm | 100.0 | MIT |
-| 9 | KnifeLemon/Filee | github | 99.99 | MIT |
-| 10 | react-native-webrtc/react-native-webrtc | github | 99.74 | MIT |
-| 11 | apache/dubbo-go | github | 99.58 | Apache-2.0 |
-| 12 | @bastani/atomic-tui | npm | 99.19 | MIT |
-| 13 | update-browserslist-db | npm | 99.05 | MIT |
-| 14 | ddnexus/pagy | github | 99.01 | MIT |
-| 15 | prisma | npm | 99.0 | Apache-2.0 |
-| 16 | SwiftOldDriver/iOS-Weekly | github | 98.99 | Apache-2.0 |
-| 17 | Kyant0/AndroidLiquidGlass | github | 98.96 | Apache-2.0 |
-| 18 | dotnetcore/BootstrapBlazor | github | 98.93 | Apache-2.0 |
-| 19 | yetone/magpie | github | 98.88 | MIT |
-| 20 | cssnano/cssnano | github | 98.82 | MIT |
-| 21 | rxdb | npm | 98.74 | Apache-2.0 |
-| 22 | fence-cli | npm | 98.55 | MIT OR Apache-2.0 |
-| 23 | harlan-zw/unlighthouse | github | 98.43 | MIT |
-| 24 | @bobfrankston/rmfmail | npm | 97.77 | MIT |
-| 25 | @ai-sdk/tui | npm | 97.76 | Apache-2.0 |
+| 1 | KnifeLemon/Filee | github | 100.0 | MIT |
+| 2 | kingcharleslzy-ai/dsh-purge | github | 100.0 | MIT |
+| 3 | affaan-m/ECC | github | 100.0 | MIT |
+| 4 | DietrichGebert/ponytail | github | 100.0 | MIT |
+| 5 | Graphify-Labs/graphify | github | 100.0 | Apache-2.0 |
+| 6 | tt-a1i/archify | github | 100.0 | Apache-2.0 |
+| 7 | puppeteer/puppeteer | github | 100.0 | Apache-2.0 |
+| 8 | OpenHands/OpenHands | github | 100.0 | MIT |
+| 9 | rtk-ai/rtk | github | 100.0 | Apache-2.0 |
+| 10 | hoppscotch/hoppscotch | github | 100.0 | MIT |
+| 11 | @oh-my-pi/pi-tui | npm | 100.0 | MIT |
+| 12 | keiyoushi/extensions-source | github | 99.97 | Apache-2.0 |
+| 13 | erkamyaman/rust-anything | github | 99.78 | MIT |
+| 14 | @bastani/atomic-tui | npm | 99.66 | MIT |
+| 15 | JodaOrg/joda-time | github | 99.56 | Apache-2.0 |
+| 16 | update-browserslist-db | npm | 99.07 | MIT |
+| 17 | NVIDIA/SkillEvaluator | github | 99.05 | Apache-2.0 |
+| 18 | prisma | npm | 98.94 | Apache-2.0 |
+| 19 | dotnetcore/BootstrapBlazor | github | 98.93 | Apache-2.0 |
+| 20 | yetone/magpie | github | 98.88 | MIT |
+| 21 | cssnano/cssnano | github | 98.83 | MIT |
+| 22 | rxdb | npm | 98.74 | Apache-2.0 |
+| 23 | harlan-zw/unlighthouse | github | 98.46 | MIT |
+| 24 | @ai-sdk/tui | npm | 97.87 | Apache-2.0 |
+| 25 | @bobfrankston/rmfmail | npm | 97.75 | MIT |
 | 26 | ayghri/i-have-adhd | github | 97.0 | MIT |
-| 27 | longitachi/ZLPhotoBrowser | github | 96.55 | Apache-2.0 |
-| 28 | @yaos-git/run-tui | npm | 96.46 | ISC |
-| 29 | @evolu/common | npm | 96.25 | MIT |
-| 30 | ChiefGyk3D/Clouds-Against-Humanity | github | 95.81 | Apache-2.0 |
-| 31 | @teaui/core | npm | 95.51 | MIT |
-| 32 | bitpay/bitcore | github | 95.49 | MIT |
-| 33 | browser-use/jev-ultrafast | github | 95.47 | MIT |
-| 34 | DietrichGebert/ponytail | github | 95.0 | MIT |
-| 35 | @assistant-ui/react-ink | npm | 94.99 | MIT |
-| 36 | @colbymchenry/codegraph | npm | 94.75 | MIT |
-| 37 | googlemaps/google-maps-services-python | github | 94.49 | Apache-2.0 |
-| 38 | nexu-io/html-video | github | 94.22 | Apache-2.0 |
-| 39 | goravel/goravel | github | 93.7 | MIT |
-| 40 | microsoft/tsdoc | github | 93.37 | MIT |
-| 41 | Niko1221/Strata | github | 92.5 | MIT |
-| 42 | seedds/nxnative | github | 92.5 | MIT |
-| 43 | robbietilton/Compositor | github | 92.46 | MIT |
-| 44 | janestreet/agent_skills | github | 92.14 | MIT |
-| 45 | go-mysql-org/go-mysql | github | 92.1 | MIT |
-| 46 | @klips-tooling/bot-cli | npm | 91.35 | Apache-2.0 |
-| 47 | darrenhinde/OpenAgentsControl | github | 90.93 | MIT |
-| 48 | @fragno-dev/lofi | npm | 90.92 | MIT |
+| 27 | @yaos-git/run-tui | npm | 96.92 | ISC |
+| 28 | longitachi/ZLPhotoBrowser | github | 96.55 | Apache-2.0 |
+| 29 | @evolu/common | npm | 96.29 | MIT |
+| 30 | nicholas-fedor/watchtower | github | 95.71 | Apache-2.0 |
+| 31 | bitpay/bitcore | github | 95.49 | MIT |
+| 32 | @assistant-ui/react-ink | npm | 95.27 | MIT |
+| 33 | coreui/coreui-free-react-admin-template | github | 94.99 | MIT |
+| 34 | @teaui/core | npm | 94.82 | MIT |
+| 35 | react-native-webrtc/react-native-webrtc | github | 94.74 | MIT |
+| 36 | @colbymchenry/codegraph | npm | 94.68 | MIT |
+| 37 | SwiftOldDriver/iOS-Weekly | github | 93.99 | Apache-2.0 |
+| 38 | microsoft/tsdoc | github | 93.37 | MIT |
+| 39 | Niko1221/Strata | github | 92.5 | MIT |
+| 40 | seedds/nxnative | github | 92.5 | MIT |
+| 41 | go-mysql-org/go-mysql | github | 92.1 | MIT |
+| 42 | apple/swift-protobuf | github | 91.64 | Apache-2.0 |
+| 43 | Chlumsky/msdfgen | github | 91.61 | MIT |
+| 44 | @klips-tooling/bot-cli | npm | 91.14 | Apache-2.0 |
+| 45 | @fragno-dev/lofi | npm | 91.03 | MIT |
+| 46 | darrenhinde/OpenAgentsControl | github | 90.93 | MIT |
+| 47 | KKKKhazix/human-writing | github | 90.92 | MIT |
+| 48 | fence-cli | npm | 90.64 | MIT OR Apache-2.0 |
 | 49 | muzei/muzei | github | 90.0 | Apache-2.0 |
 | 50 | wheresryan22/anatomy | github | 90.0 | MIT |
-| 51 | yihui-dev/awesome-opus5-5-videos | github | 89.96 | MIT |
-| 52 | @medable/mdctl-cli | npm | 88.86 | MIT |
-| 53 | anthropics/claude-plugins-community | github | 88.77 | Apache-2.0 |
-| 54 | Chlumsky/msdfgen | github | 86.61 | MIT |
+| 51 | yihui-dev/awesome-opus5-5-videos | github | 89.97 | MIT |
+| 52 | googlemaps/google-maps-services-python | github | 89.49 | Apache-2.0 |
+| 53 | janestreet/agent_skills | github | 87.21 | MIT |
+| 54 | @medable/mdctl-cli | npm | 86.37 | MIT |
 | 55 | deepseek-ai/dsh-superagent-prototype | github | 82.5 | MIT |
 | 56 | Ebony-Vinyl/dsh-our-free-model | github | 66.75 | AGPL-3.0 |
-| 57 | skipy-devtools-cli | npm | 59.77 | GNU-3 |
-| 58 | @wix/ricos-editor-elements | npm | 59.35 | — |
+| 57 | skipy-devtools-cli | npm | 61.33 | GNU-3 |
+| 58 | @wix/ricos-editor-elements | npm | 59.33 | — |
